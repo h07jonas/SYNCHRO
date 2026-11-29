@@ -1,0 +1,128 @@
+** Drc report for SYNCHRO_Booster.kicad_pcb **
+** Created on 2026-11-29T22:47:00 **
+** Report includes: Errors, Warnings **
+
+** Found 31 DRC violations **
+[starved_thermal]: Verbindung der Wärmefalle zur Zone unvollständig (Lage F.Cu; 1 Stege zu isolierter Insel verbunden)
+    Local override; error
+    @(55.8800 mm, 125.0950 mm): Zone 'GND1' [GND1] on F.Cu, priority 1
+    @(112.3950 mm, 100.3300 mm): PTH pad 7 [GND1] of U5
+[starved_thermal]: Verbindung der Wärmefalle zur Zone unvollständig (Lage F.Cu; Zone min. Steganzahl 2; tatsächlich 1)
+    Local override; error
+    @(55.8800 mm, 125.0950 mm): Zone 'GND1' [GND1] on F.Cu, priority 1
+    @(104.7750 mm, 92.7100 mm): PTH pad 11 [GND1] of U5
+[starved_thermal]: Verbindung der Wärmefalle zur Zone unvollständig (Lage F.Cu; Zone min. Steganzahl 2; tatsächlich 1)
+    Local override; error
+    @(55.8800 mm, 125.0950 mm): Zone 'GND1' [GND1] on F.Cu, priority 1
+    @(102.2350 mm, 92.7100 mm): PTH pad 12 [GND1] of U5
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(83.8200 mm, 112.8400 mm): Track [+5V] on F.Cu, length 0.1900 mm
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(55.8800 mm, 125.0950 mm): Zone 'GND1' [GND1] on F.Cu, priority 1
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(55.8800 mm, 125.0950 mm): Zone 'GND1' [GND1] on F.Cu, priority 1
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(55.8800 mm, 125.0950 mm): Zone 'GND1' [GND1] on F.Cu, priority 1
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(55.8800 mm, 125.0950 mm): Zone 'GND1' [GND1] on F.Cu, priority 1
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(55.8800 mm, 125.0950 mm): Zone 'GND1' [GND1] on F.Cu, priority 1
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(55.8800 mm, 125.0950 mm): Zone 'GND1' [GND1] on F.Cu, priority 1
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(55.8800 mm, 125.0950 mm): Zone 'GND1' [GND1] on F.Cu, priority 1
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(55.8800 mm, 125.0950 mm): Zone 'GND1' [GND1] on F.Cu, priority 1
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(55.8800 mm, 125.0950 mm): Zone 'GND1' [GND1] on F.Cu, priority 1
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(55.8800 mm, 125.0950 mm): Zone 'GND1' [GND1] on F.Cu, priority 1
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(55.8800 mm, 125.0950 mm): Zone 'GND1' [GND1] on F.Cu, priority 1
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(55.8800 mm, 125.0950 mm): Zone 'GND1' [GND1] on F.Cu, priority 1
+[isolated_copper]: Isolated copper fill
+    Local override; warning
+    @(55.8800 mm, 125.0950 mm): Zone 'GND1' [GND1] on F.Cu, priority 1
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(55.8800 mm, 154.9400 mm): Polygon on Edge.Cuts
+    @(56.2400 mm, 116.8400 mm): Polygon of J2 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(55.8800 mm, 154.9400 mm): Polygon on Edge.Cuts
+    @(55.5400 mm, 96.4000 mm): Segment of SW2 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(55.8800 mm, 154.9400 mm): Polygon on Edge.Cuts
+    @(66.9800 mm, 111.8800 mm): Segment of SW2 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(106.0800 mm, 142.4200 mm): Segment of IC1 on F.Silkscreen
+    @(106.6800 mm, 141.4200 mm): PTH pad 10 [Net-(IC1-SENSE)] of IC1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(108.5850 mm, 128.9050 mm): Reference field of IC1
+    @(106.6800 mm, 127.8200 mm): PTH pad 2 [+15V] of IC1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(106.0800 mm, 128.8200 mm): Segment of IC1 on F.Silkscreen
+    @(106.6800 mm, 127.8200 mm): PTH pad 2 [+15V] of IC1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(106.0800 mm, 128.8200 mm): Segment of IC1 on F.Silkscreen
+    @(106.6800 mm, 131.2200 mm): PTH pad 4 [Net-(IC1-CBOOT1)] of IC1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(106.0800 mm, 132.2200 mm): Segment of IC1 on F.Silkscreen
+    @(106.6800 mm, 131.2200 mm): PTH pad 4 [Net-(IC1-CBOOT1)] of IC1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(106.0800 mm, 132.2200 mm): Segment of IC1 on F.Silkscreen
+    @(106.6800 mm, 134.6200 mm): PTH pad 6 [GND1] of IC1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(106.0800 mm, 135.6200 mm): Segment of IC1 on F.Silkscreen
+    @(106.6800 mm, 138.0200 mm): PTH pad 8 [Net-(IC1-CBOOT2)] of IC1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(106.0800 mm, 135.6200 mm): Segment of IC1 on F.Silkscreen
+    @(106.6800 mm, 134.6200 mm): PTH pad 6 [GND1] of IC1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(106.0800 mm, 139.0200 mm): Segment of IC1 on F.Silkscreen
+    @(106.6800 mm, 138.0200 mm): PTH pad 8 [Net-(IC1-CBOOT2)] of IC1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(106.0800 mm, 139.0200 mm): Segment of IC1 on F.Silkscreen
+    @(106.6800 mm, 141.4200 mm): PTH pad 10 [Net-(IC1-SENSE)] of IC1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(106.0800 mm, 124.9200 mm): Segment of IC1 on F.Silkscreen
+    @(106.6800 mm, 127.8200 mm): PTH pad 2 [+15V] of IC1
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

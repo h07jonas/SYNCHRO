@@ -1,0 +1,390 @@
+** Drc report for SYNCHRO_Zentrale.kicad_pcb **
+** Created on 2026-11-29T22:47:14 **
+** Report includes: Errors, Warnings **
+
+** Found 99 DRC violations **
+[clearance]: Freiraum-Verstoß ( Freiraum 0.2000 mm; tatsächlich 0.0500 mm)
+    Local override; error
+    @(115.4400 mm, 41.0900 mm): Pad 41_1 [GND] of U1 on F.Cu
+    @(116.1400 mm, 41.0900 mm): PTH pad 41_19 [<no net>] of U1
+[clearance]: Freiraum-Verstoß ( Freiraum 0.2000 mm; tatsächlich 0.0500 mm)
+    Local override; error
+    @(115.4400 mm, 41.0900 mm): Pad 41_1 [GND] of U1 on F.Cu
+    @(114.7400 mm, 41.0900 mm): PTH pad 41_18 [<no net>] of U1
+[clearance]: Freiraum-Verstoß ( Freiraum 0.2000 mm; tatsächlich 0.0500 mm)
+    Local override; error
+    @(115.4400 mm, 41.0900 mm): Pad 41_1 [GND] of U1 on F.Cu
+    @(115.4400 mm, 40.3900 mm): PTH pad 41_10 [<no net>] of U1
+[clearance]: Freiraum-Verstoß ( Freiraum 0.2000 mm; tatsächlich 0.0500 mm)
+    Local override; error
+    @(115.4400 mm, 41.0900 mm): Pad 41_1 [GND] of U1 on F.Cu
+    @(115.4400 mm, 41.7900 mm): PTH pad 41_14 [<no net>] of U1
+[clearance]: Freiraum-Verstoß ( Freiraum 0.2000 mm; tatsächlich 0.0500 mm)
+    Local override; error
+    @(114.0400 mm, 41.0900 mm): Pad 41_2 [GND] of U1 on F.Cu
+    @(114.0400 mm, 40.3900 mm): PTH pad 41_11 [<no net>] of U1
+[clearance]: Freiraum-Verstoß ( Freiraum 0.2000 mm; tatsächlich 0.0500 mm)
+    Local override; error
+    @(114.0400 mm, 41.0900 mm): Pad 41_2 [GND] of U1 on F.Cu
+    @(114.0400 mm, 41.7900 mm): PTH pad 41_13 [<no net>] of U1
+[clearance]: Freiraum-Verstoß ( Freiraum 0.2000 mm; tatsächlich 0.0500 mm)
+    Local override; error
+    @(114.0400 mm, 41.0900 mm): Pad 41_2 [GND] of U1 on F.Cu
+    @(114.7400 mm, 41.0900 mm): PTH pad 41_18 [<no net>] of U1
+[clearance]: Freiraum-Verstoß ( Freiraum 0.2000 mm; tatsächlich 0.0500 mm)
+    Local override; error
+    @(116.8400 mm, 41.0900 mm): Pad 41_3 [GND] of U1 on F.Cu
+    @(116.8400 mm, 41.7900 mm): PTH pad 41_15 [<no net>] of U1
+[clearance]: Freiraum-Verstoß ( Freiraum 0.2000 mm; tatsächlich 0.0500 mm)
+    Local override; error
+    @(116.8400 mm, 41.0900 mm): Pad 41_3 [GND] of U1 on F.Cu
+    @(116.1400 mm, 41.0900 mm): PTH pad 41_19 [<no net>] of U1
+[clearance]: Freiraum-Verstoß ( Freiraum 0.2000 mm; tatsächlich 0.0500 mm)
+    Local override; error
+    @(116.8400 mm, 41.0900 mm): Pad 41_3 [GND] of U1 on F.Cu
+    @(116.8400 mm, 40.3900 mm): PTH pad 41_12 [<no net>] of U1
+[clearance]: Freiraum-Verstoß ( Freiraum 0.2000 mm; tatsächlich 0.0500 mm)
+    Local override; error
+    @(114.0400 mm, 42.4900 mm): Pad 41_4 [GND] of U1 on F.Cu
+    @(114.7400 mm, 42.4900 mm): PTH pad 41_20 [<no net>] of U1
+[clearance]: Freiraum-Verstoß ( Freiraum 0.2000 mm; tatsächlich 0.0500 mm)
+    Local override; error
+    @(115.4400 mm, 42.4900 mm): Pad 41_5 [GND] of U1 on F.Cu
+    @(114.7400 mm, 42.4900 mm): PTH pad 41_20 [<no net>] of U1
+[clearance]: Freiraum-Verstoß ( Freiraum 0.2000 mm; tatsächlich 0.0500 mm)
+    Local override; error
+    @(115.4400 mm, 42.4900 mm): Pad 41_5 [GND] of U1 on F.Cu
+    @(115.4400 mm, 41.7900 mm): PTH pad 41_14 [<no net>] of U1
+[clearance]: Freiraum-Verstoß ( Freiraum 0.2000 mm; tatsächlich 0.0500 mm)
+    Local override; error
+    @(115.4400 mm, 42.4900 mm): Pad 41_5 [GND] of U1 on F.Cu
+    @(116.1400 mm, 42.4900 mm): PTH pad 41_21 [<no net>] of U1
+[clearance]: Freiraum-Verstoß ( Freiraum 0.2000 mm; tatsächlich 0.0500 mm)
+    Local override; error
+    @(116.8400 mm, 42.4900 mm): Pad 41_6 [GND] of U1 on F.Cu
+    @(116.8400 mm, 41.7900 mm): PTH pad 41_15 [<no net>] of U1
+[clearance]: Freiraum-Verstoß ( Freiraum 0.2000 mm; tatsächlich 0.0500 mm)
+    Local override; error
+    @(116.8400 mm, 42.4900 mm): Pad 41_6 [GND] of U1 on F.Cu
+    @(116.1400 mm, 42.4900 mm): PTH pad 41_21 [<no net>] of U1
+[clearance]: Freiraum-Verstoß ( Freiraum 0.2000 mm; tatsächlich 0.0500 mm)
+    Local override; error
+    @(114.0400 mm, 39.6900 mm): Pad 41_7 [GND] of U1 on F.Cu
+    @(114.7400 mm, 39.6900 mm): PTH pad 41_16 [<no net>] of U1
+[clearance]: Freiraum-Verstoß ( Freiraum 0.2000 mm; tatsächlich 0.0500 mm)
+    Local override; error
+    @(115.4400 mm, 39.6900 mm): Pad 41_8 [GND] of U1 on F.Cu
+    @(114.7400 mm, 39.6900 mm): PTH pad 41_16 [<no net>] of U1
+[clearance]: Freiraum-Verstoß ( Freiraum 0.2000 mm; tatsächlich 0.0500 mm)
+    Local override; error
+    @(115.4400 mm, 39.6900 mm): Pad 41_8 [GND] of U1 on F.Cu
+    @(115.4400 mm, 40.3900 mm): PTH pad 41_10 [<no net>] of U1
+[clearance]: Freiraum-Verstoß ( Freiraum 0.2000 mm; tatsächlich 0.0500 mm)
+    Local override; error
+    @(115.4400 mm, 39.6900 mm): Pad 41_8 [GND] of U1 on F.Cu
+    @(116.1400 mm, 39.6900 mm): PTH pad 41_17 [<no net>] of U1
+[clearance]: Freiraum-Verstoß ( Freiraum 0.2000 mm; tatsächlich 0.0500 mm)
+    Local override; error
+    @(114.0400 mm, 40.3900 mm): PTH pad 41_11 [<no net>] of U1
+    @(114.0400 mm, 39.6900 mm): Pad 41_7 [GND] of U1 on F.Cu
+[clearance]: Freiraum-Verstoß ( Freiraum 0.2000 mm; tatsächlich 0.0500 mm)
+    Local override; error
+    @(116.8400 mm, 40.3900 mm): PTH pad 41_12 [<no net>] of U1
+    @(116.8400 mm, 39.6900 mm): Pad 41_9 [GND] of U1 on F.Cu
+[clearance]: Freiraum-Verstoß ( Freiraum 0.2000 mm; tatsächlich 0.0500 mm)
+    Local override; error
+    @(114.0400 mm, 41.7900 mm): PTH pad 41_13 [<no net>] of U1
+    @(114.0400 mm, 42.4900 mm): Pad 41_4 [GND] of U1 on F.Cu
+[clearance]: Freiraum-Verstoß ( Freiraum 0.2000 mm; tatsächlich 0.0500 mm)
+    Local override; error
+    @(116.1400 mm, 39.6900 mm): PTH pad 41_17 [<no net>] of U1
+    @(116.8400 mm, 39.6900 mm): Pad 41_9 [GND] of U1 on F.Cu
+[drill_out_of_range]: Lochgröße außerhalb des zulässigen Bereichs (Einschränkungen aus Platinenkonfiguration min Loch 0.3000 mm; tatsächlich 0.2000 mm)
+    Rule: Einschränkungen aus Platinenkonfiguration; error
+    @(115.4400 mm, 40.3900 mm): PTH pad 41_10 [<no net>] of U1
+[drill_out_of_range]: Lochgröße außerhalb des zulässigen Bereichs (Einschränkungen aus Platinenkonfiguration min Loch 0.3000 mm; tatsächlich 0.2000 mm)
+    Rule: Einschränkungen aus Platinenkonfiguration; error
+    @(114.0400 mm, 40.3900 mm): PTH pad 41_11 [<no net>] of U1
+[drill_out_of_range]: Lochgröße außerhalb des zulässigen Bereichs (Einschränkungen aus Platinenkonfiguration min Loch 0.3000 mm; tatsächlich 0.2000 mm)
+    Rule: Einschränkungen aus Platinenkonfiguration; error
+    @(116.8400 mm, 40.3900 mm): PTH pad 41_12 [<no net>] of U1
+[drill_out_of_range]: Lochgröße außerhalb des zulässigen Bereichs (Einschränkungen aus Platinenkonfiguration min Loch 0.3000 mm; tatsächlich 0.2000 mm)
+    Rule: Einschränkungen aus Platinenkonfiguration; error
+    @(114.0400 mm, 41.7900 mm): PTH pad 41_13 [<no net>] of U1
+[drill_out_of_range]: Lochgröße außerhalb des zulässigen Bereichs (Einschränkungen aus Platinenkonfiguration min Loch 0.3000 mm; tatsächlich 0.2000 mm)
+    Rule: Einschränkungen aus Platinenkonfiguration; error
+    @(115.4400 mm, 41.7900 mm): PTH pad 41_14 [<no net>] of U1
+[drill_out_of_range]: Lochgröße außerhalb des zulässigen Bereichs (Einschränkungen aus Platinenkonfiguration min Loch 0.3000 mm; tatsächlich 0.2000 mm)
+    Rule: Einschränkungen aus Platinenkonfiguration; error
+    @(116.8400 mm, 41.7900 mm): PTH pad 41_15 [<no net>] of U1
+[drill_out_of_range]: Lochgröße außerhalb des zulässigen Bereichs (Einschränkungen aus Platinenkonfiguration min Loch 0.3000 mm; tatsächlich 0.2000 mm)
+    Rule: Einschränkungen aus Platinenkonfiguration; error
+    @(114.7400 mm, 39.6900 mm): PTH pad 41_16 [<no net>] of U1
+[drill_out_of_range]: Lochgröße außerhalb des zulässigen Bereichs (Einschränkungen aus Platinenkonfiguration min Loch 0.3000 mm; tatsächlich 0.2000 mm)
+    Rule: Einschränkungen aus Platinenkonfiguration; error
+    @(116.1400 mm, 39.6900 mm): PTH pad 41_17 [<no net>] of U1
+[drill_out_of_range]: Lochgröße außerhalb des zulässigen Bereichs (Einschränkungen aus Platinenkonfiguration min Loch 0.3000 mm; tatsächlich 0.2000 mm)
+    Rule: Einschränkungen aus Platinenkonfiguration; error
+    @(114.7400 mm, 41.0900 mm): PTH pad 41_18 [<no net>] of U1
+[drill_out_of_range]: Lochgröße außerhalb des zulässigen Bereichs (Einschränkungen aus Platinenkonfiguration min Loch 0.3000 mm; tatsächlich 0.2000 mm)
+    Rule: Einschränkungen aus Platinenkonfiguration; error
+    @(116.1400 mm, 41.0900 mm): PTH pad 41_19 [<no net>] of U1
+[drill_out_of_range]: Lochgröße außerhalb des zulässigen Bereichs (Einschränkungen aus Platinenkonfiguration min Loch 0.3000 mm; tatsächlich 0.2000 mm)
+    Rule: Einschränkungen aus Platinenkonfiguration; error
+    @(114.7400 mm, 42.4900 mm): PTH pad 41_20 [<no net>] of U1
+[drill_out_of_range]: Lochgröße außerhalb des zulässigen Bereichs (Einschränkungen aus Platinenkonfiguration min Loch 0.3000 mm; tatsächlich 0.2000 mm)
+    Rule: Einschränkungen aus Platinenkonfiguration; error
+    @(116.1400 mm, 42.4900 mm): PTH pad 41_21 [<no net>] of U1
+[starved_thermal]: Verbindung der Wärmefalle zur Zone unvollständig (Lage F.Cu; 4 Stege zu isolierter Insel verbunden)
+    Local override; error
+    @(80.0100 mm, 20.3200 mm): Zone 'GND' [GND] on F.Cu, priority 0
+    @(154.9400 mm, 91.5200 mm): PTH pad 4 [GND] of J6
+[starved_thermal]: Verbindung der Wärmefalle zur Zone unvollständig (Lage F.Cu; Zone min. Steganzahl 2; tatsächlich 1)
+    Local override; error
+    @(80.0100 mm, 20.3200 mm): Zone 'GND' [GND] on F.Cu, priority 0
+    @(114.0400 mm, 41.0900 mm): Pad 41_2 [GND] of U1 on F.Cu
+[starved_thermal]: Verbindung der Wärmefalle zur Zone unvollständig (Lage F.Cu; Zone min. Steganzahl 2; tatsächlich 1)
+    Local override; error
+    @(80.0100 mm, 20.3200 mm): Zone 'GND' [GND] on F.Cu, priority 0
+    @(116.8400 mm, 41.0900 mm): Pad 41_3 [GND] of U1 on F.Cu
+[starved_thermal]: Verbindung der Wärmefalle zur Zone unvollständig (Lage F.Cu; Zone min. Steganzahl 2; tatsächlich 1)
+    Local override; error
+    @(80.0100 mm, 20.3200 mm): Zone 'GND' [GND] on F.Cu, priority 0
+    @(115.4400 mm, 42.4900 mm): Pad 41_5 [GND] of U1 on F.Cu
+[starved_thermal]: Verbindung der Wärmefalle zur Zone unvollständig (Lage F.Cu; Zone min. Steganzahl 2; tatsächlich 1)
+    Local override; error
+    @(80.0100 mm, 20.3200 mm): Zone 'GND' [GND] on F.Cu, priority 0
+    @(115.4400 mm, 39.6900 mm): Pad 41_8 [GND] of U1 on F.Cu
+[solder_mask_bridge]: Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen
+    Rule: Mindestbreite der Lötstoppmaske aus Platinenkonfiguration; error
+    @(115.4400 mm, 40.3900 mm): PTH pad 41_10 [<no net>] of U1
+    @(115.4400 mm, 41.0900 mm): Pad 41_1 [GND] of U1 on F.Cu
+[solder_mask_bridge]: Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen
+    Rule: Mindestbreite der Lötstoppmaske aus Platinenkonfiguration; error
+    @(115.4400 mm, 40.3900 mm): PTH pad 41_10 [<no net>] of U1
+    @(115.4400 mm, 39.6900 mm): Pad 41_8 [GND] of U1 on F.Cu
+[solder_mask_bridge]: Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen
+    Rule: Mindestbreite der Lötstoppmaske aus Platinenkonfiguration; error
+    @(114.0400 mm, 40.3900 mm): PTH pad 41_11 [<no net>] of U1
+    @(114.0400 mm, 41.0900 mm): Pad 41_2 [GND] of U1 on F.Cu
+[solder_mask_bridge]: Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen
+    Rule: Mindestbreite der Lötstoppmaske aus Platinenkonfiguration; error
+    @(114.0400 mm, 40.3900 mm): PTH pad 41_11 [<no net>] of U1
+    @(114.0400 mm, 39.6900 mm): Pad 41_7 [GND] of U1 on F.Cu
+[solder_mask_bridge]: Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen
+    Rule: Mindestbreite der Lötstoppmaske aus Platinenkonfiguration; error
+    @(116.8400 mm, 40.3900 mm): PTH pad 41_12 [<no net>] of U1
+    @(116.8400 mm, 41.0900 mm): Pad 41_3 [GND] of U1 on F.Cu
+[solder_mask_bridge]: Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen
+    Rule: Mindestbreite der Lötstoppmaske aus Platinenkonfiguration; error
+    @(116.8400 mm, 40.3900 mm): PTH pad 41_12 [<no net>] of U1
+    @(116.8400 mm, 39.6900 mm): Pad 41_9 [GND] of U1 on F.Cu
+[solder_mask_bridge]: Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen
+    Rule: Mindestbreite der Lötstoppmaske aus Platinenkonfiguration; error
+    @(114.0400 mm, 41.7900 mm): PTH pad 41_13 [<no net>] of U1
+    @(114.0400 mm, 41.0900 mm): Pad 41_2 [GND] of U1 on F.Cu
+[solder_mask_bridge]: Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen
+    Rule: Mindestbreite der Lötstoppmaske aus Platinenkonfiguration; error
+    @(114.0400 mm, 41.7900 mm): PTH pad 41_13 [<no net>] of U1
+    @(114.0400 mm, 42.4900 mm): Pad 41_4 [GND] of U1 on F.Cu
+[solder_mask_bridge]: Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen
+    Rule: Mindestbreite der Lötstoppmaske aus Platinenkonfiguration; error
+    @(115.4400 mm, 41.7900 mm): PTH pad 41_14 [<no net>] of U1
+    @(115.4400 mm, 41.0900 mm): Pad 41_1 [GND] of U1 on F.Cu
+[solder_mask_bridge]: Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen
+    Rule: Mindestbreite der Lötstoppmaske aus Platinenkonfiguration; error
+    @(115.4400 mm, 41.7900 mm): PTH pad 41_14 [<no net>] of U1
+    @(115.4400 mm, 42.4900 mm): Pad 41_5 [GND] of U1 on F.Cu
+[solder_mask_bridge]: Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen
+    Rule: Mindestbreite der Lötstoppmaske aus Platinenkonfiguration; error
+    @(116.8400 mm, 41.7900 mm): PTH pad 41_15 [<no net>] of U1
+    @(116.8400 mm, 41.0900 mm): Pad 41_3 [GND] of U1 on F.Cu
+[solder_mask_bridge]: Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen
+    Rule: Mindestbreite der Lötstoppmaske aus Platinenkonfiguration; error
+    @(116.8400 mm, 41.7900 mm): PTH pad 41_15 [<no net>] of U1
+    @(116.8400 mm, 42.4900 mm): Pad 41_6 [GND] of U1 on F.Cu
+[solder_mask_bridge]: Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen
+    Rule: Mindestbreite der Lötstoppmaske aus Platinenkonfiguration; error
+    @(114.7400 mm, 39.6900 mm): PTH pad 41_16 [<no net>] of U1
+    @(114.0400 mm, 39.6900 mm): Pad 41_7 [GND] of U1 on F.Cu
+[solder_mask_bridge]: Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen
+    Rule: Mindestbreite der Lötstoppmaske aus Platinenkonfiguration; error
+    @(114.7400 mm, 39.6900 mm): PTH pad 41_16 [<no net>] of U1
+    @(115.4400 mm, 39.6900 mm): Pad 41_8 [GND] of U1 on F.Cu
+[solder_mask_bridge]: Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen
+    Rule: Mindestbreite der Lötstoppmaske aus Platinenkonfiguration; error
+    @(116.1400 mm, 39.6900 mm): PTH pad 41_17 [<no net>] of U1
+    @(115.4400 mm, 39.6900 mm): Pad 41_8 [GND] of U1 on F.Cu
+[solder_mask_bridge]: Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen
+    Rule: Mindestbreite der Lötstoppmaske aus Platinenkonfiguration; error
+    @(116.1400 mm, 39.6900 mm): PTH pad 41_17 [<no net>] of U1
+    @(116.8400 mm, 39.6900 mm): Pad 41_9 [GND] of U1 on F.Cu
+[solder_mask_bridge]: Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen
+    Rule: Mindestbreite der Lötstoppmaske aus Platinenkonfiguration; error
+    @(114.7400 mm, 41.0900 mm): PTH pad 41_18 [<no net>] of U1
+    @(115.4400 mm, 41.0900 mm): Pad 41_1 [GND] of U1 on F.Cu
+[solder_mask_bridge]: Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen
+    Rule: Mindestbreite der Lötstoppmaske aus Platinenkonfiguration; error
+    @(114.7400 mm, 41.0900 mm): PTH pad 41_18 [<no net>] of U1
+    @(114.0400 mm, 41.0900 mm): Pad 41_2 [GND] of U1 on F.Cu
+[solder_mask_bridge]: Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen
+    Rule: Mindestbreite der Lötstoppmaske aus Platinenkonfiguration; error
+    @(116.1400 mm, 41.0900 mm): PTH pad 41_19 [<no net>] of U1
+    @(115.4400 mm, 41.0900 mm): Pad 41_1 [GND] of U1 on F.Cu
+[solder_mask_bridge]: Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen
+    Rule: Mindestbreite der Lötstoppmaske aus Platinenkonfiguration; error
+    @(116.1400 mm, 41.0900 mm): PTH pad 41_19 [<no net>] of U1
+    @(116.8400 mm, 41.0900 mm): Pad 41_3 [GND] of U1 on F.Cu
+[solder_mask_bridge]: Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen
+    Rule: Mindestbreite der Lötstoppmaske aus Platinenkonfiguration; error
+    @(114.7400 mm, 42.4900 mm): PTH pad 41_20 [<no net>] of U1
+    @(114.0400 mm, 42.4900 mm): Pad 41_4 [GND] of U1 on F.Cu
+[solder_mask_bridge]: Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen
+    Rule: Mindestbreite der Lötstoppmaske aus Platinenkonfiguration; error
+    @(114.7400 mm, 42.4900 mm): PTH pad 41_20 [<no net>] of U1
+    @(115.4400 mm, 42.4900 mm): Pad 41_5 [GND] of U1 on F.Cu
+[solder_mask_bridge]: Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen
+    Rule: Mindestbreite der Lötstoppmaske aus Platinenkonfiguration; error
+    @(116.1400 mm, 42.4900 mm): PTH pad 41_21 [<no net>] of U1
+    @(115.4400 mm, 42.4900 mm): Pad 41_5 [GND] of U1 on F.Cu
+[solder_mask_bridge]: Vorderseitige Lötstoppöffnung über Elementen mit verschiedenen Netzen
+    Rule: Mindestbreite der Lötstoppmaske aus Platinenkonfiguration; error
+    @(116.1400 mm, 42.4900 mm): PTH pad 41_21 [<no net>] of U1
+    @(116.8400 mm, 42.4900 mm): Pad 41_6 [GND] of U1 on F.Cu
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(90.1700 mm, 31.7500 mm): Rectangle on Edge.Cuts
+    @(83.7000 mm, 49.8400 mm): Segment of J1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(90.1700 mm, 31.7500 mm): Rectangle on Edge.Cuts
+    @(83.7000 mm, 62.5800 mm): Segment of J1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(90.1700 mm, 31.7500 mm): Rectangle on Edge.Cuts
+    @(86.1800 mm, 68.4600 mm): Segment of J10 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(90.1700 mm, 31.7500 mm): Rectangle on Edge.Cuts
+    @(93.4300 mm, 77.4600 mm): Segment of J10 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(90.1700 mm, 31.7500 mm): Rectangle on Edge.Cuts
+    @(107.9400 mm, 32.6000 mm): Segment of U1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(90.1700 mm, 31.7500 mm): Rectangle on Edge.Cuts
+    @(125.9400 mm, 25.8800 mm): Segment of U1 on F.Silkscreen
+[lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "SYNCHRO_Library" nicht
+    Local override; warning
+    @(168.1650 mm, 80.0300 mm): Footprint J4
+[lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "SYNCHRO_Library" nicht
+    Local override; warning
+    @(138.1250 mm, 99.6950 mm): Footprint IC1
+[lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "SYNCHRO_Library" nicht
+    Local override; warning
+    @(93.9800 mm, 56.2100 mm): Footprint J1
+[lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "SYNCHRO_Library" nicht
+    Local override; warning
+    @(155.4650 mm, 95.2700 mm): Footprint J6
+[lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "SYNCHRO_Library" nicht
+    Local override; warning
+    @(113.0300 mm, 71.4100 mm): Footprint PS1
+[lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "SYNCHRO_Library" nicht
+    Local override; warning
+    @(155.4650 mm, 49.5900 mm): Footprint J9
+[lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "SYNCHRO_Library" nicht
+    Local override; warning
+    @(99.7800 mm, 73.6600 mm): Footprint J10
+[lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "SYNCHRO_Library" nicht
+    Local override; warning
+    @(95.2500 mm, 41.9100 mm): Footprint IC3
+[lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "SYNCHRO_Library" nicht
+    Local override; warning
+    @(168.1650 mm, 49.5900 mm): Footprint J2
+[lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "SYNCHRO_Library" nicht
+    Local override; warning
+    @(155.4650 mm, 64.7900 mm): Footprint J8
+[lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "SYNCHRO_Library" nicht
+    Local override; warning
+    @(110.4900 mm, 83.8200 mm): Footprint PS2
+[lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "SYNCHRO_Library" nicht
+    Local override; warning
+    @(168.1650 mm, 64.7700 mm): Footprint J3
+[lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "SYNCHRO_Library" nicht
+    Local override; warning
+    @(168.1650 mm, 95.3100 mm): Footprint J5
+[lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "SYNCHRO_Library" nicht
+    Local override; warning
+    @(155.4650 mm, 80.0700 mm): Footprint J7
+[lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "SYNCHRO_Library" nicht
+    Local override; warning
+    @(138.1250 mm, 42.5450 mm): Footprint IC2
+[lib_footprint_issues]: Die aktuelle Konfiguration enthält die Footprint-Bibliothek "SYNCHRO_Library" nicht
+    Local override; warning
+    @(116.9400 mm, 38.6300 mm): Footprint U1
+[silk_overlap]: Silkscreen clearance
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(107.8000 mm, 104.4575 mm): Reference field of D3
+    @(104.1400 mm, 104.4575 mm): Arc of D2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(111.7600 mm, 104.4575 mm): Arc of D3 on F.Silkscreen
+    @(115.4200 mm, 104.4575 mm): Reference field of D4
+[silk_overlap]: Silkscreen clearance
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(96.5200 mm, 90.6550 mm): Reference field of D7
+    @(96.5250 mm, 86.9950 mm): Arc of D6 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(104.5088 mm, 49.1700 mm): Segment of C4 on F.Silkscreen
+    @(103.7975 mm, 48.2600 mm): Reference field of C4
+[silk_overlap]: Silkscreen clearance
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(104.5088 mm, 47.3500 mm): Segment of C4 on F.Silkscreen
+    @(103.7975 mm, 48.2600 mm): Reference field of C4
+[silk_overlap]: Silkscreen clearance
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(101.8925 mm, 45.1600 mm): Reference field of C11
+    @(101.1812 mm, 46.5200 mm): Segment of C11 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(101.8925 mm, 45.1600 mm): Reference field of C11
+    @(101.1812 mm, 43.8000 mm): Segment of C11 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(96.6100 mm, 35.4188 mm): Segment of C12 on F.Silkscreen
+    @(95.2500 mm, 34.7075 mm): Reference field of C12
+[silk_overlap]: Silkscreen clearance
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(93.8900 mm, 35.4188 mm): Segment of C12 on F.Silkscreen
+    @(95.2500 mm, 34.7075 mm): Reference field of C12
+[silk_overlap]: Silkscreen clearance
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(93.0128 mm, 35.4280 mm): Segment of C3 on F.Silkscreen
+    @(92.1028 mm, 34.7167 mm): Reference field of C3
+[silk_overlap]: Silkscreen clearance
+    Rule: Einschränkungen aus Platinenkonfiguration zum Bestückungsdruck; warning
+    @(91.1928 mm, 35.4280 mm): Segment of C3 on F.Silkscreen
+    @(92.1028 mm, 34.7167 mm): Reference field of C3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(94.6300 mm, 74.6600 mm): Reference field of J10
+    @(93.9800 mm, 73.6600 mm): PTH pad 2 [GND] of J10
+
+** Found 1 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.4400 mm, 42.4900 mm): Pad 41_5 [GND] of U1 on F.Cu
+    @(115.4400 mm, 41.0900 mm): Pad 41_1 [GND] of U1 on F.Cu
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

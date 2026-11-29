@@ -7,6 +7,7 @@
 // Board: "ESP32 Dev Module", Arduino-ESP32 Core 3.x
 
 #include <WiFi.h>
+#include <ESPmDNS.h>
 #include <WebSocketsServer.h>
 #include <ArduinoJson.h>
 #include "dcc.h"
@@ -17,6 +18,8 @@ const char* WIFI_SSID = "";
 const char* WIFI_PASS = "";
 const char* AP_SSID   = "SYNCHRO";
 const char* AP_PASS   = "synchro123";     // mind. 8 Zeichen
+const int   AP_CHANNEL = 6;
+const char* MDNS_NAME = "synchro";        // erreichbar auch als synchro.local
 
 const char* FW_VERSION = "0.1";
 const uint32_t WATCHDOG_MS = 3000;        // nichts vom Browser → alle Loks stoppen
@@ -92,7 +95,11 @@ void handle(uint8_t client, const JsonDocument& d) {
 }
 
 void onWs(uint8_t client, WStype_t type, uint8_t* payload, size_t len) {
-  if (type == WStype_DISCONNECTED) {
+  if (type == WStype_CONNECTED) {
+    Serial.printf("Browser %u verbunden\n", client);
+    lastRx = millis();
+  } else if (type == WStype_DISCONNECTED) {
+    Serial.printf("Browser %u getrennt\n", client);
     if (ws.connectedClients() == 0) stopAll(false);       // Verbindung weg → Loks anhalten
   } else if (type == WStype_TEXT) {
     lastRx = millis();
@@ -101,19 +108,33 @@ void onWs(uint8_t client, WStype_t type, uint8_t* payload, size_t len) {
   }
 }
 
+bool isSta = false;
+
 void setup() {
   Serial.begin(115200);
+  delay(300);
+  Serial.printf("\nSYNCHRO-Firmware %s | Chip %s | DCC-Pins A=%d B=%d EN=%d\n",
+                FW_VERSION, ESP.getChipModel(), DCC_PIN_A, DCC_PIN_B, DCC_PIN_EN);
   dcc::begin();
 
-  bool sta = strlen(WIFI_SSID) > 0;
-  if (sta) {
+  // 1) Heim-/Schul-WLAN, falls eingetragen und erreichbar
+  if (strlen(WIFI_SSID) > 0) {
+    WiFi.mode(WIFI_STA);
     WiFi.begin(WIFI_SSID, WIFI_PASS);
     uint32_t t0 = millis();
     while (WiFi.status() != WL_CONNECTED && millis() - t0 < 15000) delay(250);
-    sta = WiFi.status() == WL_CONNECTED;
+    isSta = WiFi.status() == WL_CONNECTED;
   }
-  if (!sta) { WiFi.softAP(AP_SSID, AP_PASS); Serial.print("AP "); Serial.println(AP_SSID); }
-  Serial.print("IP: "); Serial.println(sta ? WiFi.localIP() : WiFi.softAPIP());
+  // 2) sonst eigenes WLAN aufspannen
+  if (!isSta) {
+    WiFi.mode(WIFI_AP);
+    bool ok = WiFi.softAP(AP_SSID, AP_PASS, AP_CHANNEL);
+    Serial.printf("WLAN \"%s\" (Passwort %s, Kanal %d): %s\n", AP_SSID, AP_PASS, AP_CHANNEL, ok ? "OK" : "FEHLER");
+  }
+  WiFi.setSleep(false);                       // geringere Latenz
+  Serial.print("IP: "); Serial.println(isSta ? WiFi.localIP() : WiFi.softAPIP());
+
+  if (MDNS.begin(MDNS_NAME)) Serial.printf("Name: %s.local\n", MDNS_NAME);
 
   ws.begin(); ws.onEvent(onWs);
   lastRx = millis();
@@ -121,6 +142,14 @@ void setup() {
 
 void loop() {
   ws.loop();
+
+  // Lebenszeichen auf der seriellen Konsole (hilft bei der Fehlersuche)
+  static uint32_t lastLog = 0;
+  if (millis() - lastLog > 5000) {
+    lastLog = millis();
+    Serial.printf("[%lus] %s | Browser verbunden: %d | Gleis: %s\n", millis() / 1000,
+                  isSta ? "STA" : "AP", ws.connectedClients(), trackOn ? "AN" : "AUS");
+  }
 
   // Watchdog: Browser meldet sich nicht mehr → Loks anhalten (einmalig)
   static bool wdFired = false;

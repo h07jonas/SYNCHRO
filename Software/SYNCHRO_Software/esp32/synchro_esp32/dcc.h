@@ -1,28 +1,45 @@
-// DCC-Signalerzeugung für ESP32 (Arduino-ESP32 Core 3.x).
-// Zwei komplementäre Pins (DCC_A/DCC_B) gehen an die Eingänge einer H-Brücke (z.B. L298N IN1/IN2,
-// LMD18200 DIR+PWM, DRV8871 ...). Ein Enable-Pin schaltet das Gleis.
+// DCC-Signalerzeugung für ESP32 (Arduino-ESP32 Core 3.x) – läuft auf ESP32, S2, S3, C3, C6.
+//
+// Ausgang: zwei komplementäre Pins (A/B) für die H-Brücke bzw. die Treiber-ICs der SYNCHRO-Zentrale.
+// Pins werden automatisch nach Chip gewählt. Überschreiben: vor #include "dcc.h" definieren
+// (oder oben in synchro_esp32.ino).
+//
+//   Klassischer ESP32 (DevKit)      : A=25, B=26, EN=27
+//   ESP32-S3 / S2 / C3 / C6 (Zentrale): A=4,  B=5,  EN=-1 (kein Enable-Pin; "Gleis aus" = beide Pins LOW)
 #pragma once
 #include <Arduino.h>
 
-#define DCC_PIN_A   25
-#define DCC_PIN_B   26
-#define DCC_PIN_EN  27   // HIGH = Gleis an
+#ifndef DCC_PIN_A
+  #if CONFIG_IDF_TARGET_ESP32
+    #define DCC_PIN_A   25
+    #define DCC_PIN_B   26
+    #define DCC_PIN_EN  27     // HIGH = Gleis an, -1 = kein Enable-Pin
+  #else
+    #define DCC_PIN_A   4      // SYNCHRO-Zentrale: IO4 → Z_Out_DCC_Signal_A
+    #define DCC_PIN_B   5      // SYNCHRO-Zentrale: IO5 → Z_Out_DCC_Signal_B
+    #define DCC_PIN_EN  -1
+  #endif
+#endif
 
 namespace dcc {
 
 struct Packet { uint8_t data[6]; uint8_t len; };
 
 // ── ISR-Seite ──────────────────────────────────────────────
+// Ein Timer-Tick = 58 µs = Halbbit einer "1". Eine "0" dauert 2 Ticks pro Halbbit (116 µs, laut NMRA erlaubt).
 static hw_timer_t* timer = nullptr;
-static volatile uint8_t  bits[96];
-static volatile uint8_t  bitCount = 0, bitIdx = 0, phase = 0, curBit = 1;
-static volatile uint8_t  nextBits[96];
-static volatile uint8_t  nextCount = 0;
-static volatile bool     nextReady = false;
+static volatile uint8_t bits[96];
+static volatile uint8_t bitCount = 0, bitIdx = 0, phase = 0, curBit = 1, hold = 0;
+static volatile uint8_t nextBits[96];
+static volatile uint8_t nextCount = 0;
+static volatile bool    nextReady = false;
+static volatile bool    outputOn = false;
 
-static void IRAM_ATTR onHalfBit() {
-  if (phase == 0) {                       // Beginn eines neuen Bits
-    if (bitIdx >= bitCount) {             // Paket zu Ende → nächstes übernehmen (oder wiederholen)
+static void IRAM_ATTR onTick() {
+  if (hold) { hold--; return; }
+  bool level;
+  if (phase == 0) {                          // Beginn eines neuen Bits
+    if (bitIdx >= bitCount) {                // Paket zu Ende → nächstes übernehmen (sonst wiederholen)
       if (nextReady) {
         for (uint8_t i = 0; i < nextCount; i++) bits[i] = nextBits[i];
         bitCount = nextCount; nextReady = false;
@@ -30,49 +47,53 @@ static void IRAM_ATTR onHalfBit() {
       bitIdx = 0;
     }
     curBit = bitCount ? bits[bitIdx++] : 1;
-    digitalWrite(DCC_PIN_A, HIGH); digitalWrite(DCC_PIN_B, LOW);
-    phase = 1;
+    level = true; phase = 1;
   } else {
-    digitalWrite(DCC_PIN_A, LOW);  digitalWrite(DCC_PIN_B, HIGH);
-    phase = 0;
+    level = false; phase = 0;
   }
-  timerAlarm(timer, curBit ? 58 : 100, true, 0);   // µs pro Halbbit: 1 = 58, 0 = 100
+  if (outputOn) { digitalWrite(DCC_PIN_A, level); digitalWrite(DCC_PIN_B, !level); }
+  else          { digitalWrite(DCC_PIN_A, LOW);   digitalWrite(DCC_PIN_B, LOW); }
+  hold = curBit ? 0 : 1;
 }
 
 // ── Paket → Bitstrom ───────────────────────────────────────
-static void buildBits(const Packet& p, volatile uint8_t* out, uint8_t& n) {
-  n = 0;
-  for (int i = 0; i < 14; i++) out[n++] = 1;              // Präambel
-  uint8_t x = 0;
+static uint8_t buildBits(const Packet& p, volatile uint8_t* out) {
+  uint8_t n = 0, x = 0;
+  for (int i = 0; i < 14; i++) out[n++] = 1;               // Präambel
   for (uint8_t b = 0; b < p.len; b++) {
-    out[n++] = 0;                                          // Trennbit
+    out[n++] = 0;                                           // Trennbit
     for (int k = 7; k >= 0; k--) out[n++] = (p.data[b] >> k) & 1;
     x ^= p.data[b];
   }
   out[n++] = 0;
-  for (int k = 7; k >= 0; k--) out[n++] = (x >> k) & 1;    // Prüfbyte
-  out[n++] = 1;                                            // Endbit
+  for (int k = 7; k >= 0; k--) out[n++] = (x >> k) & 1;     // Prüfbyte
+  out[n++] = 1;                                             // Endbit
+  return n;
 }
 
-// true, wenn der ISR bereit für das nächste Paket ist
+// true, wenn die ISR bereit für das nächste Paket ist
 inline bool wantsPacket() { return !nextReady; }
 
 inline void submit(const Packet& p) {
-  uint8_t n; buildBits(p, nextBits, n);
-  nextCount = n; nextReady = true;
+  nextCount = buildBits(p, nextBits);
+  nextReady = true;
+}
+
+inline void trackPower(bool on) {
+  outputOn = on;
+  if (DCC_PIN_EN >= 0) digitalWrite(DCC_PIN_EN, on ? HIGH : LOW);
 }
 
 inline void begin() {
-  pinMode(DCC_PIN_A, OUTPUT); pinMode(DCC_PIN_B, OUTPUT); pinMode(DCC_PIN_EN, OUTPUT);
-  digitalWrite(DCC_PIN_EN, LOW);
+  pinMode(DCC_PIN_A, OUTPUT); pinMode(DCC_PIN_B, OUTPUT);
+  digitalWrite(DCC_PIN_A, LOW); digitalWrite(DCC_PIN_B, LOW);
+  if (DCC_PIN_EN >= 0) { pinMode(DCC_PIN_EN, OUTPUT); digitalWrite(DCC_PIN_EN, LOW); }
   Packet idle = {{0xFF, 0x00}, 2};
-  buildBits(idle, bits, bitCount);
-  timer = timerBegin(1000000);                             // 1 MHz
-  timerAttachInterrupt(timer, &onHalfBit);
-  timerAlarm(timer, 100, true, 0);
+  bitCount = buildBits(idle, bits);
+  timer = timerBegin(1000000);                              // 1 MHz
+  timerAttachInterrupt(timer, &onTick);
+  timerAlarm(timer, 58, true, 0);                           // alle 58 µs
 }
-
-inline void trackPower(bool on) { digitalWrite(DCC_PIN_EN, on ? HIGH : LOW); }
 
 // ── Paketbau ───────────────────────────────────────────────
 static uint8_t putAddr(Packet& p, uint16_t addr) {
@@ -83,7 +104,7 @@ static uint8_t putAddr(Packet& p, uint16_t addr) {
 // pct 0..100, dir +1/-1, estop → Schrittwert 1
 inline Packet speed(uint16_t addr, uint8_t pct, int dir, bool estop = false) {
   Packet p; uint8_t i = putAddr(p, addr);
-  uint8_t step = estop ? 1 : (pct == 0 ? 0 : 2 + (uint8_t)((pct * 125 + 50) / 100));   // 128-Fahrstufen: 2..127
+  uint8_t step = estop ? 1 : (pct == 0 ? 0 : 2 + (uint8_t)((pct * 125 + 50) / 100));   // 128 Fahrstufen: 2..127
   p.data[i++] = 0x3F;
   p.data[i++] = (dir >= 0 ? 0x80 : 0x00) | step;
   p.len = i; return p;

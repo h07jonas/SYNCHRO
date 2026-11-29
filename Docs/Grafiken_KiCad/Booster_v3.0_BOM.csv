@@ -1,0 +1,29 @@
+value,footprint,quantity,references
+MountingHole_3.2mm_M3,MountingHole:MountingHole_3.2mm_M3,4,"['REF**', 'REF**', 'REF**', 'REF**']"
+MF-R185-2-99,SYNCHRO_Library:Fuse_Bourns_MF-R185,1,['F1']
+100nF,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,5,"['C11', 'C9', 'C10', 'C12', 'C1']"
+1k,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,4,"['R4', 'R2', 'R13', 'R12']"
+"1,2k",Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,2,"['R7', 'R8']"
+SMAJ16CA-E3/61,Diode_SMD:D_SMA-SMB_Universal_Handsoldering,1,['D3']
+Power_Input,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",1,['J2']
+Conn_01x02_Pin,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",1,['J1']
+470uF,Capacitor_THT:CP_Radial_D10.0mm_P5.00mm,2,"['C2', 'C3']"
+10uF 50V,Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm,1,['C8']
+LED,LED_THT:LED_D5.0mm,2,"['D5', 'D4']"
+100m,Resistor_SMD:R_2512_6332Metric_Pad1.40x3.35mm_HandSolder,1,['R1']
+10k,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,1,['R11']
+6N137,SYNCHRO_Library:DIP762W50P254L977H451Q8,2,"['U2', 'U3']"
+SW_SPDT,TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-3-5.08_1x03_P5.08mm_Horizontal,1,['SW2']
+74HC02,Package_DIP:DIP-14_W7.62mm_LongPads,1,['U5']
+10nF,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm,1,['C4']
+R-78E5.0-0.5,SYNCHRO_Library:CONV_R-78E5.0-0.5,1,['PS1']
+B4B-XH-A,SYNCHRO_Library:JST_B4B-XH-A_LF__SN_,1,['J3']
+22nF 50V,Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm,3,"['C6', 'C7', 'C5']"
+LM393P,SYNCHRO_Library:DIP762W50P254L977H451Q8,1,['U1']
+L6203,SYNCHRO_Library:MULTIWATT-11,1,['IC1']
+10,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,1,['R6']
+1N4148,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal,2,"['D1', 'D2']"
+24k,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,1,['R3']
+SW_Push,Button_Switch_THT:SW_PUSH_6mm,1,['SW1']
+"4,7k",Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,3,"['R9', 'R10', 'R5']"
+Messpunkt,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,1,['J4']

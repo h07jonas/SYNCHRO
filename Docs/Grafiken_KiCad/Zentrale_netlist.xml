@@ -1,0 +1,2435 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>C:\Users\jonas\Desktop\SYNCHRO\Hardware\SYNCHRO_Zentrale\SYNCHRO_Zentrale.kicad_sch</source>
+    <date>2026-11-29T22:50:50</date>
+    <tool>Eeschema 10.0.6</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>SYNCHRO_Zentrale.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4c9e38f7-db8d-4c38-98e4-09939d7de62a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>0.1uF</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0995efef-7ff3-47e3-9729-d72865280782</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a048cee6-73e4-4c38-a323-9fff0419fa72</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>0.1uF</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>292b445f-a0b2-41bd-9870-41c042f1fa93</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ee7c66ae-781d-43ec-94ba-3e134bb118f7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d76bc98f-5e1c-4933-8b7c-352bc1a1ffc5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9508aa89-04ed-410d-8a8a-2caaf204f774</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c1ee3a90-097f-480b-b7e6-b48178e067ae</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dec7897d-fe1b-46b5-914f-c4025a028f4a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d8df5958-fa61-452e-831b-131bb9cde611</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e834510e-0a41-481e-8871-2e0ea83d19e3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C12">
+      <value>22uF</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder</footprint>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d1360e88-a2ef-46e2-9bce-9e03ca21644d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>PMEG3010ER</value>
+      <footprint>Diode_SMD:Nexperia_CFP3_SOD-123W</footprint>
+      <description>Schottky diode</description>
+      <fields>
+        <field name="Footprint">Diode_SMD:Nexperia_CFP3_SOD-123W</field>
+        <field name="Datasheet"/>
+        <field name="Description">Schottky diode</field>
+      </fields>
+      <libsource lib="Device" part="D_Schottky" description="Schottky diode"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c27a7f87-33cf-434b-8646-4d54ff1acf45</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>LED</value>
+      <footprint>LED_THT:LED_D5.0mm</footprint>
+      <description>Light emitting diode</description>
+      <fields>
+        <field name="Sim.Pins">1=K 2=A</field>
+        <field name="Footprint">LED_THT:LED_D5.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Light emitting diode</field>
+      </fields>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="Sim.Pins" value="1=K 2=A"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>13e64826-c02e-4b5c-90e3-65648721b9d6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D3">
+      <value>LED</value>
+      <footprint>LED_THT:LED_D5.0mm</footprint>
+      <description>Light emitting diode</description>
+      <fields>
+        <field name="Sim.Pins">1=K 2=A</field>
+        <field name="Footprint">LED_THT:LED_D5.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Light emitting diode</field>
+      </fields>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="Sim.Pins" value="1=K 2=A"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d0fd3fc3-8f82-45f2-be08-fb2943eb612a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D4">
+      <value>LED</value>
+      <footprint>LED_THT:LED_D5.0mm</footprint>
+      <description>Light emitting diode</description>
+      <fields>
+        <field name="Sim.Pins">1=K 2=A</field>
+        <field name="Footprint">LED_THT:LED_D5.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Light emitting diode</field>
+      </fields>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="Sim.Pins" value="1=K 2=A"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f02bdc89-080d-4c45-aec8-715d7179b1ff</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D5">
+      <value>LED</value>
+      <footprint>LED_THT:LED_D5.0mm</footprint>
+      <description>Light emitting diode</description>
+      <fields>
+        <field name="Sim.Pins">1=K 2=A</field>
+        <field name="Footprint">LED_THT:LED_D5.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Light emitting diode</field>
+      </fields>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="Sim.Pins" value="1=K 2=A"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>73bdc2e0-4a5e-4745-aa3b-5d80b52aa921</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D6">
+      <value>LED</value>
+      <footprint>LED_THT:LED_D5.0mm</footprint>
+      <description>Light emitting diode</description>
+      <fields>
+        <field name="Sim.Pins">1=K 2=A</field>
+        <field name="Footprint">LED_THT:LED_D5.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Light emitting diode</field>
+      </fields>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="Sim.Pins" value="1=K 2=A"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9990be34-e535-4e68-8c23-4cecfe65416e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D7">
+      <value>LED</value>
+      <footprint>LED_THT:LED_D5.0mm</footprint>
+      <description>Light emitting diode</description>
+      <fields>
+        <field name="Sim.Pins">1=K 2=A</field>
+        <field name="Footprint">LED_THT:LED_D5.0mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Light emitting diode</field>
+      </fields>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="Sim.Pins" value="1=K 2=A"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b8fabdc2-9233-48f5-895b-44973da966e0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="IC1">
+      <value>MC74VHCT541ADWR2G</value>
+      <footprint>SYNCHRO_Library:SOIC127P1030X265-20N</footprint>
+      <datasheet>https://www.onsemi.com/pub/Collateral/MC74VHC541-D.PDF</datasheet>
+      <description>High Speed: tPD = 5.4ns (Typ) at VCC = 5V; Low Noise: VOLP = 1.6V (Max); Balanced Propagation Delays; TTL-Compatible Inputs: VIL = 0.8V; VIH = 2.0V; ESD Performance: HBM &gt; 2000V; Machine Model &gt; 200V; Designed for 4.5V to 5.5V Operating Range; Latchup Performance Exceeds 300mA; Chip Complexity: 134 FETs or 33.5 Equivalent Gates; Low Power Dissipation: ICC = 4A (Max) at TA = 25 C; Pin and Function Compatible with Other Standard Logic Families; Power Down Protection Provided on Inputs and Outputs; Pb-Free Pa</description>
+      <fields>
+        <field name="Height">2.65</field>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+        <field name="Manufacturer_Name">onsemi</field>
+        <field name="Manufacturer_Part_Number">MC74VHCT541ADWR2G</field>
+        <field name="Footprint">SYNCHRO_Library:SOIC127P1030X265-20N</field>
+        <field name="Datasheet">https://www.onsemi.com/pub/Collateral/MC74VHC541-D.PDF</field>
+        <field name="Description">High Speed: tPD = 5.4ns (Typ) at VCC = 5V; Low Noise: VOLP = 1.6V (Max); Balanced Propagation Delays; TTL-Compatible Inputs: VIL = 0.8V; VIH = 2.0V; ESD Performance: HBM &gt; 2000V; Machine Model &gt; 200V; Designed for 4.5V to 5.5V Operating Range; Latchup Performance Exceeds 300mA; Chip Complexity: 134 FETs or 33.5 Equivalent Gates; Low Power Dissipation: ICC = 4A (Max) at TA = 25 C; Pin and Function Compatible with Other Standard Logic Families; Power Down Protection Provided on Inputs and Outputs; Pb-Free Pa</field>
+      </fields>
+      <libsource lib="SYNCHRO_Library" part="MC74VHCT541ADWR2G" description="High Speed: tPD = 5.4ns (Typ) at VCC = 5V; Low Noise: VOLP = 1.6V (Max); Balanced Propagation Delays; TTL-Compatible Inputs: VIL = 0.8V; VIH = 2.0V; ESD Performance: HBM &gt; 2000V; Machine Model &gt; 200V; Designed for 4.5V to 5.5V Operating Range; Latchup Performance Exceeds 300mA; Chip Complexity: 134 FETs or 33.5 Equivalent Gates; Low Power Dissipation: ICC = 4A (Max) at TA = 25 C; Pin and Function Compatible with Other Standard Logic Families; Power Down Protection Provided on Inputs and Outputs; Pb-Free Pa"/>
+      <property name="Height" value="2.65"/>
+      <property name="Mouser Part Number" value=""/>
+      <property name="Mouser Price/Stock" value=""/>
+      <property name="Manufacturer_Name" value="onsemi"/>
+      <property name="Manufacturer_Part_Number" value="MC74VHCT541ADWR2G"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f8c8f6c9-d354-4d3b-b84e-1efcff593b58</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="20"/>
+            <pin num="19"/>
+            <pin num="18"/>
+            <pin num="17"/>
+            <pin num="16"/>
+            <pin num="15"/>
+            <pin num="14"/>
+            <pin num="13"/>
+            <pin num="12"/>
+            <pin num="11"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="IC2">
+      <value>MC74VHCT541ADWR2G</value>
+      <footprint>SYNCHRO_Library:SOIC127P1030X265-20N</footprint>
+      <datasheet>https://www.onsemi.com/pub/Collateral/MC74VHC541-D.PDF</datasheet>
+      <description>High Speed: tPD = 5.4ns (Typ) at VCC = 5V; Low Noise: VOLP = 1.6V (Max); Balanced Propagation Delays; TTL-Compatible Inputs: VIL = 0.8V; VIH = 2.0V; ESD Performance: HBM &gt; 2000V; Machine Model &gt; 200V; Designed for 4.5V to 5.5V Operating Range; Latchup Performance Exceeds 300mA; Chip Complexity: 134 FETs or 33.5 Equivalent Gates; Low Power Dissipation: ICC = 4A (Max) at TA = 25 C; Pin and Function Compatible with Other Standard Logic Families; Power Down Protection Provided on Inputs and Outputs; Pb-Free Pa</description>
+      <fields>
+        <field name="Height">2.65</field>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+        <field name="Manufacturer_Name">onsemi</field>
+        <field name="Manufacturer_Part_Number">MC74VHCT541ADWR2G</field>
+        <field name="Footprint">SYNCHRO_Library:SOIC127P1030X265-20N</field>
+        <field name="Datasheet">https://www.onsemi.com/pub/Collateral/MC74VHC541-D.PDF</field>
+        <field name="Description">High Speed: tPD = 5.4ns (Typ) at VCC = 5V; Low Noise: VOLP = 1.6V (Max); Balanced Propagation Delays; TTL-Compatible Inputs: VIL = 0.8V; VIH = 2.0V; ESD Performance: HBM &gt; 2000V; Machine Model &gt; 200V; Designed for 4.5V to 5.5V Operating Range; Latchup Performance Exceeds 300mA; Chip Complexity: 134 FETs or 33.5 Equivalent Gates; Low Power Dissipation: ICC = 4A (Max) at TA = 25 C; Pin and Function Compatible with Other Standard Logic Families; Power Down Protection Provided on Inputs and Outputs; Pb-Free Pa</field>
+      </fields>
+      <libsource lib="SYNCHRO_Library" part="MC74VHCT541ADWR2G" description="High Speed: tPD = 5.4ns (Typ) at VCC = 5V; Low Noise: VOLP = 1.6V (Max); Balanced Propagation Delays; TTL-Compatible Inputs: VIL = 0.8V; VIH = 2.0V; ESD Performance: HBM &gt; 2000V; Machine Model &gt; 200V; Designed for 4.5V to 5.5V Operating Range; Latchup Performance Exceeds 300mA; Chip Complexity: 134 FETs or 33.5 Equivalent Gates; Low Power Dissipation: ICC = 4A (Max) at TA = 25 C; Pin and Function Compatible with Other Standard Logic Families; Power Down Protection Provided on Inputs and Outputs; Pb-Free Pa"/>
+      <property name="Height" value="2.65"/>
+      <property name="Mouser Part Number" value=""/>
+      <property name="Mouser Price/Stock" value=""/>
+      <property name="Manufacturer_Name" value="onsemi"/>
+      <property name="Manufacturer_Part_Number" value="MC74VHCT541ADWR2G"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c4642ac3-02b6-4e2d-aa11-6496676c6984</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="20"/>
+            <pin num="19"/>
+            <pin num="18"/>
+            <pin num="17"/>
+            <pin num="16"/>
+            <pin num="15"/>
+            <pin num="14"/>
+            <pin num="13"/>
+            <pin num="12"/>
+            <pin num="11"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="IC3">
+      <value>AZ1117CH-3.3TRG1</value>
+      <footprint>SYNCHRO_Library:SOT230P700X180-4N</footprint>
+      <datasheet>https://www.diodes.com//assets/Datasheets/AZ1117C.pdf</datasheet>
+      <description>1.35A 3.3V LDO Reg. Current Limit SOT223 DiodesZetex AZ1117CH-3.3TRG1, LDO Voltage Regulator, 0.8A, 3.3 V +/-1%, maximum of 15 Vin, 3-Pin SOT-223</description>
+      <fields>
+        <field name="Height">1.8</field>
+        <field name="Mouser Part Number">621-AZ1117CH-3.3TRG1</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/AZ1117CH-3.3TRG1?qs=FKu9oBikfSm7ntaG6olPSQ%3D%3D</field>
+        <field name="Manufacturer_Name">Diodes Incorporated</field>
+        <field name="Manufacturer_Part_Number">AZ1117CH-3.3TRG1</field>
+        <field name="Footprint">SYNCHRO_Library:SOT230P700X180-4N</field>
+        <field name="Datasheet">https://www.diodes.com//assets/Datasheets/AZ1117C.pdf</field>
+        <field name="Description">1.35A 3.3V LDO Reg. Current Limit SOT223 DiodesZetex AZ1117CH-3.3TRG1, LDO Voltage Regulator, 0.8A, 3.3 V +/-1%, maximum of 15 Vin, 3-Pin SOT-223</field>
+      </fields>
+      <libsource lib="SYNCHRO_Library" part="AZ1117CH-3.3TRG1" description="1.35A 3.3V LDO Reg. Current Limit SOT223 DiodesZetex AZ1117CH-3.3TRG1, LDO Voltage Regulator, 0.8A, 3.3 V +/-1%, maximum of 15 Vin, 3-Pin SOT-223"/>
+      <property name="Height" value="1.8"/>
+      <property name="Mouser Part Number" value="621-AZ1117CH-3.3TRG1"/>
+      <property name="Mouser Price/Stock" value="https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/AZ1117CH-3.3TRG1?qs=FKu9oBikfSm7ntaG6olPSQ%3D%3D"/>
+      <property name="Manufacturer_Name" value="Diodes Incorporated"/>
+      <property name="Manufacturer_Part_Number" value="AZ1117CH-3.3TRG1"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>165f244e-5619-4e39-900d-3da43bf48c31</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>GSB22120RSKEU</value>
+      <footprint>SYNCHRO_Library:AMPHENOL_GSB22120RSKEU</footprint>
+      <description>USB 2.0, Type B, Receptacle, Right Angle, 4 Pins, Shell Kink with Nickel Plating, 30μin Gold, Dip 2.55mm, Ivory High Temperature Housing, Tray Packaging</description>
+      <fields>
+        <field name="MF">Amphenol FCI</field>
+        <field name="MAXIMUM_PACKAGE_HEIGHT">11.25mm</field>
+        <field name="Package">None</field>
+        <field name="Price">None</field>
+        <field name="Check_prices">https://www.snapeda.com/parts/GSB22120RSKEU/Amphenol/view-part/?ref=eda</field>
+        <field name="STANDARD">Manufacturer Recommendations</field>
+        <field name="PARTREV">E</field>
+        <field name="SnapEDA_Link">https://www.snapeda.com/parts/GSB22120RSKEU/Amphenol/view-part/?ref=snap</field>
+        <field name="MP">GSB22120RSKEU</field>
+        <field name="Purchase-URL">https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=4877156&amp;manufacturer=Amphenol FCI&amp;part_name=GSB22120RSKEU&amp;search_term=gsb22120rskeu</field>
+        <field name="Availability">In Stock</field>
+        <field name="MANUFACTURER">Amphenol</field>
+        <field name="Footprint">SYNCHRO_Library:AMPHENOL_GSB22120RSKEU</field>
+        <field name="Datasheet"/>
+        <field name="Description">USB 2.0, Type B, Receptacle, Right Angle, 4 Pins, Shell Kink with Nickel Plating, 30μin Gold, Dip 2.55mm, Ivory High Temperature Housing, Tray Packaging</field>
+      </fields>
+      <libsource lib="SYNCHRO_Library" part="GSB22120RSKEU" description="USB 2.0, Type B, Receptacle, Right Angle, 4 Pins, Shell Kink with Nickel Plating, 30μin Gold, Dip 2.55mm, Ivory High Temperature Housing, Tray Packaging"/>
+      <property name="MF" value="Amphenol FCI"/>
+      <property name="MAXIMUM_PACKAGE_HEIGHT" value="11.25mm"/>
+      <property name="Package" value="None"/>
+      <property name="Price" value="None"/>
+      <property name="Check_prices" value="https://www.snapeda.com/parts/GSB22120RSKEU/Amphenol/view-part/?ref=eda"/>
+      <property name="STANDARD" value="Manufacturer Recommendations"/>
+      <property name="PARTREV" value="E"/>
+      <property name="SnapEDA_Link" value="https://www.snapeda.com/parts/GSB22120RSKEU/Amphenol/view-part/?ref=snap"/>
+      <property name="MP" value="GSB22120RSKEU"/>
+      <property name="Purchase-URL" value="https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=4877156&amp;manufacturer=Amphenol FCI&amp;part_name=GSB22120RSKEU&amp;search_term=gsb22120rskeu"/>
+      <property name="Availability" value="In Stock"/>
+      <property name="MANUFACTURER" value="Amphenol"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8240dc6f-14db-4796-a5bf-dc0e11c36cd7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="SH1"/>
+            <pin num="SH2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>B4B-XH-A_LF__SN_</value>
+      <footprint>SYNCHRO_Library:JST_B4B-XH-A_LF__SN_</footprint>
+      <fields>
+        <field name="MF"/>
+        <field name="MAXIMUM_PACKAGE_HEIGHT"/>
+        <field name="Package"/>
+        <field name="Price"/>
+        <field name="Check_prices"/>
+        <field name="STANDARD"/>
+        <field name="PARTREV"/>
+        <field name="SnapEDA_Link"/>
+        <field name="MP"/>
+        <field name="Availability"/>
+        <field name="MANUFACTURER"/>
+        <field name="Footprint">SYNCHRO_Library:JST_B4B-XH-A_LF__SN_</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SYNCHRO_Library" part="B4B-XH-A_LF__SN_" description=""/>
+      <property name="MF" value=""/>
+      <property name="MAXIMUM_PACKAGE_HEIGHT" value=""/>
+      <property name="Package" value=""/>
+      <property name="Price" value=""/>
+      <property name="Check_prices" value=""/>
+      <property name="STANDARD" value=""/>
+      <property name="PARTREV" value=""/>
+      <property name="SnapEDA_Link" value=""/>
+      <property name="MP" value=""/>
+      <property name="Availability" value=""/>
+      <property name="MANUFACTURER" value=""/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>97495a62-e9bd-4dce-898d-d5b1b8ab7f59</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>B4B-XH-A_LF__SN_</value>
+      <footprint>SYNCHRO_Library:JST_B4B-XH-A_LF__SN_</footprint>
+      <fields>
+        <field name="MF"/>
+        <field name="MAXIMUM_PACKAGE_HEIGHT"/>
+        <field name="Package"/>
+        <field name="Price"/>
+        <field name="Check_prices"/>
+        <field name="STANDARD"/>
+        <field name="PARTREV"/>
+        <field name="SnapEDA_Link"/>
+        <field name="MP"/>
+        <field name="Availability"/>
+        <field name="MANUFACTURER"/>
+        <field name="Footprint">SYNCHRO_Library:JST_B4B-XH-A_LF__SN_</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SYNCHRO_Library" part="B4B-XH-A_LF__SN_" description=""/>
+      <property name="MF" value=""/>
+      <property name="MAXIMUM_PACKAGE_HEIGHT" value=""/>
+      <property name="Package" value=""/>
+      <property name="Price" value=""/>
+      <property name="Check_prices" value=""/>
+      <property name="STANDARD" value=""/>
+      <property name="PARTREV" value=""/>
+      <property name="SnapEDA_Link" value=""/>
+      <property name="MP" value=""/>
+      <property name="Availability" value=""/>
+      <property name="MANUFACTURER" value=""/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>26823543-7679-4127-80ac-26682a3781a2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>B4B-XH-A_LF__SN_</value>
+      <footprint>SYNCHRO_Library:JST_B4B-XH-A_LF__SN_</footprint>
+      <fields>
+        <field name="MF"/>
+        <field name="MAXIMUM_PACKAGE_HEIGHT"/>
+        <field name="Package"/>
+        <field name="Price"/>
+        <field name="Check_prices"/>
+        <field name="STANDARD"/>
+        <field name="PARTREV"/>
+        <field name="SnapEDA_Link"/>
+        <field name="MP"/>
+        <field name="Availability"/>
+        <field name="MANUFACTURER"/>
+        <field name="Footprint">SYNCHRO_Library:JST_B4B-XH-A_LF__SN_</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SYNCHRO_Library" part="B4B-XH-A_LF__SN_" description=""/>
+      <property name="MF" value=""/>
+      <property name="MAXIMUM_PACKAGE_HEIGHT" value=""/>
+      <property name="Package" value=""/>
+      <property name="Price" value=""/>
+      <property name="Check_prices" value=""/>
+      <property name="STANDARD" value=""/>
+      <property name="PARTREV" value=""/>
+      <property name="SnapEDA_Link" value=""/>
+      <property name="MP" value=""/>
+      <property name="Availability" value=""/>
+      <property name="MANUFACTURER" value=""/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>29e9c170-61c5-467b-a2ca-9840828fe607</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J5">
+      <value>B4B-XH-A_LF__SN_</value>
+      <footprint>SYNCHRO_Library:JST_B4B-XH-A_LF__SN_</footprint>
+      <fields>
+        <field name="MF"/>
+        <field name="MAXIMUM_PACKAGE_HEIGHT"/>
+        <field name="Package"/>
+        <field name="Price"/>
+        <field name="Check_prices"/>
+        <field name="STANDARD"/>
+        <field name="PARTREV"/>
+        <field name="SnapEDA_Link"/>
+        <field name="MP"/>
+        <field name="Availability"/>
+        <field name="MANUFACTURER"/>
+        <field name="Footprint">SYNCHRO_Library:JST_B4B-XH-A_LF__SN_</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SYNCHRO_Library" part="B4B-XH-A_LF__SN_" description=""/>
+      <property name="MF" value=""/>
+      <property name="MAXIMUM_PACKAGE_HEIGHT" value=""/>
+      <property name="Package" value=""/>
+      <property name="Price" value=""/>
+      <property name="Check_prices" value=""/>
+      <property name="STANDARD" value=""/>
+      <property name="PARTREV" value=""/>
+      <property name="SnapEDA_Link" value=""/>
+      <property name="MP" value=""/>
+      <property name="Availability" value=""/>
+      <property name="MANUFACTURER" value=""/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c0eacf97-12e3-4c79-bca6-876ecc02b38e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J6">
+      <value>B4B-XH-A_LF__SN_</value>
+      <footprint>SYNCHRO_Library:JST_B4B-XH-A_LF__SN_</footprint>
+      <fields>
+        <field name="MF"/>
+        <field name="MAXIMUM_PACKAGE_HEIGHT"/>
+        <field name="Package"/>
+        <field name="Price"/>
+        <field name="Check_prices"/>
+        <field name="STANDARD"/>
+        <field name="PARTREV"/>
+        <field name="SnapEDA_Link"/>
+        <field name="MP"/>
+        <field name="Availability"/>
+        <field name="MANUFACTURER"/>
+        <field name="Footprint">SYNCHRO_Library:JST_B4B-XH-A_LF__SN_</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SYNCHRO_Library" part="B4B-XH-A_LF__SN_" description=""/>
+      <property name="MF" value=""/>
+      <property name="MAXIMUM_PACKAGE_HEIGHT" value=""/>
+      <property name="Package" value=""/>
+      <property name="Price" value=""/>
+      <property name="Check_prices" value=""/>
+      <property name="STANDARD" value=""/>
+      <property name="PARTREV" value=""/>
+      <property name="SnapEDA_Link" value=""/>
+      <property name="MP" value=""/>
+      <property name="Availability" value=""/>
+      <property name="MANUFACTURER" value=""/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5892fafd-060b-46ef-8ac8-93437c440353</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J7">
+      <value>B4B-XH-A_LF__SN_</value>
+      <footprint>SYNCHRO_Library:JST_B4B-XH-A_LF__SN_</footprint>
+      <fields>
+        <field name="MF"/>
+        <field name="MAXIMUM_PACKAGE_HEIGHT"/>
+        <field name="Package"/>
+        <field name="Price"/>
+        <field name="Check_prices"/>
+        <field name="STANDARD"/>
+        <field name="PARTREV"/>
+        <field name="SnapEDA_Link"/>
+        <field name="MP"/>
+        <field name="Availability"/>
+        <field name="MANUFACTURER"/>
+        <field name="Footprint">SYNCHRO_Library:JST_B4B-XH-A_LF__SN_</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SYNCHRO_Library" part="B4B-XH-A_LF__SN_" description=""/>
+      <property name="MF" value=""/>
+      <property name="MAXIMUM_PACKAGE_HEIGHT" value=""/>
+      <property name="Package" value=""/>
+      <property name="Price" value=""/>
+      <property name="Check_prices" value=""/>
+      <property name="STANDARD" value=""/>
+      <property name="PARTREV" value=""/>
+      <property name="SnapEDA_Link" value=""/>
+      <property name="MP" value=""/>
+      <property name="Availability" value=""/>
+      <property name="MANUFACTURER" value=""/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a60b9ab2-b167-4a98-ae36-f1316c5f428b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J8">
+      <value>B4B-XH-A_LF__SN_</value>
+      <footprint>SYNCHRO_Library:JST_B4B-XH-A_LF__SN_</footprint>
+      <fields>
+        <field name="MF"/>
+        <field name="MAXIMUM_PACKAGE_HEIGHT"/>
+        <field name="Package"/>
+        <field name="Price"/>
+        <field name="Check_prices"/>
+        <field name="STANDARD"/>
+        <field name="PARTREV"/>
+        <field name="SnapEDA_Link"/>
+        <field name="MP"/>
+        <field name="Availability"/>
+        <field name="MANUFACTURER"/>
+        <field name="Footprint">SYNCHRO_Library:JST_B4B-XH-A_LF__SN_</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SYNCHRO_Library" part="B4B-XH-A_LF__SN_" description=""/>
+      <property name="MF" value=""/>
+      <property name="MAXIMUM_PACKAGE_HEIGHT" value=""/>
+      <property name="Package" value=""/>
+      <property name="Price" value=""/>
+      <property name="Check_prices" value=""/>
+      <property name="STANDARD" value=""/>
+      <property name="PARTREV" value=""/>
+      <property name="SnapEDA_Link" value=""/>
+      <property name="MP" value=""/>
+      <property name="Availability" value=""/>
+      <property name="MANUFACTURER" value=""/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7ac9dce4-3c20-4de0-80bb-527d7295293f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J9">
+      <value>B4B-XH-A_LF__SN_</value>
+      <footprint>SYNCHRO_Library:JST_B4B-XH-A_LF__SN_</footprint>
+      <fields>
+        <field name="MF"/>
+        <field name="MAXIMUM_PACKAGE_HEIGHT"/>
+        <field name="Package"/>
+        <field name="Price"/>
+        <field name="Check_prices"/>
+        <field name="STANDARD"/>
+        <field name="PARTREV"/>
+        <field name="SnapEDA_Link"/>
+        <field name="MP"/>
+        <field name="Availability"/>
+        <field name="MANUFACTURER"/>
+        <field name="Footprint">SYNCHRO_Library:JST_B4B-XH-A_LF__SN_</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="SYNCHRO_Library" part="B4B-XH-A_LF__SN_" description=""/>
+      <property name="MF" value=""/>
+      <property name="MAXIMUM_PACKAGE_HEIGHT" value=""/>
+      <property name="Package" value=""/>
+      <property name="Price" value=""/>
+      <property name="Check_prices" value=""/>
+      <property name="STANDARD" value=""/>
+      <property name="PARTREV" value=""/>
+      <property name="SnapEDA_Link" value=""/>
+      <property name="MP" value=""/>
+      <property name="Availability" value=""/>
+      <property name="MANUFACTURER" value=""/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6c6eb9ba-1d67-43e1-abae-9fc8477b0547</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J10">
+      <value>694106301002</value>
+      <footprint>SYNCHRO_Library:694106301002</footprint>
+      <datasheet>https://www.we-online.com/catalog/datasheet/694106301002.pdf</datasheet>
+      <description>WR-DCPJ_THT_R/A_Plastic DCPowerJack_THT_R/A_Plastic_CenterPin_ 2.0</description>
+      <fields>
+        <field name="Height">11</field>
+        <field name="Mouser Part Number">710-694106301002</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Wurth-Elektronik/694106301002?qs=a9WhcLg8qCwOEkcI62k5mA%3D%3D</field>
+        <field name="Manufacturer_Name">Wurth Elektronik</field>
+        <field name="Manufacturer_Part_Number">694106301002</field>
+        <field name="Footprint">SYNCHRO_Library:694106301002</field>
+        <field name="Datasheet">https://www.we-online.com/catalog/datasheet/694106301002.pdf</field>
+        <field name="Description">WR-DCPJ_THT_R/A_Plastic DCPowerJack_THT_R/A_Plastic_CenterPin_ 2.0</field>
+      </fields>
+      <libsource lib="SYNCHRO_Library" part="694106301002" description="WR-DCPJ_THT_R/A_Plastic DCPowerJack_THT_R/A_Plastic_CenterPin_ 2.0"/>
+      <property name="Height" value="11"/>
+      <property name="Mouser Part Number" value="710-694106301002"/>
+      <property name="Mouser Price/Stock" value="https://www.mouser.co.uk/ProductDetail/Wurth-Elektronik/694106301002?qs=a9WhcLg8qCwOEkcI62k5mA%3D%3D"/>
+      <property name="Manufacturer_Name" value="Wurth Elektronik"/>
+      <property name="Manufacturer_Part_Number" value="694106301002"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d36592d8-a69d-488b-beeb-14bce7caf887</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="PS1">
+      <value>R-78E3.3-0.5</value>
+      <footprint>SYNCHRO_Library:CONV_R-78E3.3-0.5</footprint>
+      <description>Recom Switching Regulator, 6 - 28V dc Input, 3.3V dc Output, 0.5A | RECOM Power Inc. R-78E3.3-0.5</description>
+      <fields>
+        <field name="MF">Recom Power</field>
+        <field name="MAXIMUM_PACKAGE_HEIGHT">10.40mm</field>
+        <field name="Package">SIP-3 Recom Power</field>
+        <field name="Price">None</field>
+        <field name="Check_prices">https://www.snapeda.com/parts/R-78E3.3-0.5/Recom+Power/view-part/?ref=eda</field>
+        <field name="STANDARD">Manufacturer Recommendations</field>
+        <field name="PARTREV">4</field>
+        <field name="SnapEDA_Link">https://www.snapeda.com/parts/R-78E3.3-0.5/Recom+Power/view-part/?ref=snap</field>
+        <field name="MP">R-78E3.3-0.5</field>
+        <field name="Purchase-URL">https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=229066&amp;manufacturer=Recom Power&amp;part_name=R-78E3.3-0.5&amp;search_term=r-78e3.3-0.5</field>
+        <field name="Availability">In Stock</field>
+        <field name="MANUFACTURER">RECOM</field>
+        <field name="Footprint">SYNCHRO_Library:CONV_R-78E3.3-0.5</field>
+        <field name="Datasheet"/>
+        <field name="Description">Recom Switching Regulator, 6 - 28V dc Input, 3.3V dc Output, 0.5A | RECOM Power Inc. R-78E3.3-0.5</field>
+      </fields>
+      <libsource lib="SYNCHRO_Library" part="R-78E3.3-0.5" description="Recom Switching Regulator, 6 - 28V dc Input, 3.3V dc Output, 0.5A | RECOM Power Inc. R-78E3.3-0.5"/>
+      <property name="MF" value="Recom Power"/>
+      <property name="MAXIMUM_PACKAGE_HEIGHT" value="10.40mm"/>
+      <property name="Package" value="SIP-3 Recom Power"/>
+      <property name="Price" value="None"/>
+      <property name="Check_prices" value="https://www.snapeda.com/parts/R-78E3.3-0.5/Recom+Power/view-part/?ref=eda"/>
+      <property name="STANDARD" value="Manufacturer Recommendations"/>
+      <property name="PARTREV" value="4"/>
+      <property name="SnapEDA_Link" value="https://www.snapeda.com/parts/R-78E3.3-0.5/Recom+Power/view-part/?ref=snap"/>
+      <property name="MP" value="R-78E3.3-0.5"/>
+      <property name="Purchase-URL" value="https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=229066&amp;manufacturer=Recom Power&amp;part_name=R-78E3.3-0.5&amp;search_term=r-78e3.3-0.5"/>
+      <property name="Availability" value="In Stock"/>
+      <property name="MANUFACTURER" value="RECOM"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>37d0450c-6d29-4a1d-83cb-0fa97ff1b2ca</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="PS2">
+      <value>R-78E5.0-1.0</value>
+      <footprint>SYNCHRO_Library:R78E5010</footprint>
+      <datasheet>http://www.recom-power.com/pdf/Innoline/R-78Exx-1.0.pdf</datasheet>
+      <description>Non-Isolated DC/DC Converters 8-28Vin 5V 1.0A THRU</description>
+      <fields>
+        <field name="Height">10.4</field>
+        <field name="Mouser Part Number">919-R-78E5.0-1.0</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/RECOM-Power/R-78E5.0-1.0?qs=T0XSgvH75d4EsZCU9I5HVA%3D%3D</field>
+        <field name="Manufacturer_Name">RECOM Power</field>
+        <field name="Manufacturer_Part_Number">R-78E5.0-1.0</field>
+        <field name="Footprint">SYNCHRO_Library:R78E5010</field>
+        <field name="Datasheet">http://www.recom-power.com/pdf/Innoline/R-78Exx-1.0.pdf</field>
+        <field name="Description">Non-Isolated DC/DC Converters 8-28Vin 5V 1.0A THRU</field>
+      </fields>
+      <libsource lib="SYNCHRO_Library" part="R-78E5.0-1.0" description="Non-Isolated DC/DC Converters 8-28Vin 5V 1.0A THRU"/>
+      <property name="Height" value="10.4"/>
+      <property name="Mouser Part Number" value="919-R-78E5.0-1.0"/>
+      <property name="Mouser Price/Stock" value="https://www.mouser.co.uk/ProductDetail/RECOM-Power/R-78E5.0-1.0?qs=T0XSgvH75d4EsZCU9I5HVA%3D%3D"/>
+      <property name="Manufacturer_Name" value="RECOM Power"/>
+      <property name="Manufacturer_Part_Number" value="R-78E5.0-1.0"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6559b84e-7ae5-46b9-86bf-c2f8468d0cab</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0e8040bd-90ae-4099-a027-95d044ea0658</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>04276d57-c3a7-4037-a8ad-5402e851d2b4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>303c2798-1a7b-42a3-ba16-02e73e4ec0dd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7a1b3da7-f7de-4e74-9d73-0fa8ddcf82d5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cb994542-30c0-41b5-ac3f-b5bf152b084c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>720d39f1-52e6-4667-b760-083a0716b521</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>220</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>255e4e9a-f80d-4cea-b3bf-819b6aefa87c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>220</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bdedaba5-f649-4f3d-92a4-261ceb9c86c3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>220</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1990adda-a98b-4b3f-9290-3ba6ef8d2730</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>220</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d5af2ed9-a152-4ad0-931f-c468df37eaab</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>220</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>54b3a5c8-2028-4f34-b2b3-d4ea01aef09f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>470</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>613cb0aa-0fa6-40fe-b7ee-bf9e05f7518d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW1">
+      <value>SW_Push</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <description>Push button switch, generic, two pins</description>
+      <fields>
+        <field name="Footprint">Button_Switch_THT:SW_PUSH_6mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <libsource lib="Switch" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>45054844-8134-43c5-8edf-8d9d30af87e0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW2">
+      <value>SW_Push</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <description>Push button switch, generic, two pins</description>
+      <fields>
+        <field name="Footprint">Button_Switch_THT:SW_PUSH_6mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <libsource lib="Switch" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5cd66858-5310-4886-bd57-5323ae8bf6d5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW3">
+      <value>SW_Push</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <description>Push button switch, generic, two pins</description>
+      <fields>
+        <field name="Footprint">Button_Switch_THT:SW_PUSH_6mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <libsource lib="Switch" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>14f1fb6e-1fce-4b08-8938-b7feac2f79e8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW4">
+      <value>SW_Push</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <description>Push button switch, generic, two pins</description>
+      <fields>
+        <field name="Footprint">Button_Switch_THT:SW_PUSH_6mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <libsource lib="Switch" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>918df215-d77d-4eba-bc80-23e6e3aa3dc1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW5">
+      <value>SW_Push</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <description>Push button switch, generic, two pins</description>
+      <fields>
+        <field name="Footprint">Button_Switch_THT:SW_PUSH_6mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <libsource lib="Switch" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e7c97ae5-44f7-40a6-ab71-371f27926d40</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW6">
+      <value>SW_Push</value>
+      <footprint>Button_Switch_THT:SW_PUSH_6mm</footprint>
+      <description>Push button switch, generic, two pins</description>
+      <fields>
+        <field name="Footprint">Button_Switch_THT:SW_PUSH_6mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <libsource lib="Switch" part="SW_Push" description="Push button switch, generic, two pins"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d7c43818-3e58-47f6-a419-e3b4f7d803e5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>ESP32-S3-WROOM-1-N8R8</value>
+      <footprint>SYNCHRO_Library:ESP32S3WROOM1N8R8</footprint>
+      <description>Bluetooth, WiFi 802.11b/g/n, Bluetooth v5.0 Transceiver Module 2.4GHz PCB Trace Surface Mount</description>
+      <fields>
+        <field name="MF">Espressif Systems</field>
+        <field name="PACKAGE">SMD-41 Espressif Systems</field>
+        <field name="PRICE">None</field>
+        <field name="Package">NON STANDARD Espressif Systems</field>
+        <field name="Check_prices">https://www.snapeda.com/parts/ESP32-S3-WROOM-1-N8R8/Espressif+Systems/view-part/?ref=eda</field>
+        <field name="Price">None</field>
+        <field name="SnapEDA_Link">https://www.snapeda.com/parts/ESP32-S3-WROOM-1-N8R8/Espressif+Systems/view-part/?ref=snap</field>
+        <field name="MP">ESP32-S3-WROOM-1-N8R8</field>
+        <field name="Purchase-URL">https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=8936581&amp;manufacturer=Espressif Systems&amp;part_name=ESP32-S3-WROOM-1-N8R8&amp;search_term=esp32 s3 wroom 1</field>
+        <field name="Availability">In Stock</field>
+        <field name="AVAILABILITY">In Stock</field>
+        <field name="PURCHASE-URL">https://pricing.snapeda.com/search/part/ESP32S3WROOM1N8R8/?ref=eda</field>
+        <field name="Footprint">SYNCHRO_Library:ESP32S3WROOM1N8R8</field>
+        <field name="Datasheet"/>
+        <field name="Description">Bluetooth, WiFi 802.11b/g/n, Bluetooth v5.0 Transceiver Module 2.4GHz PCB Trace Surface Mount</field>
+      </fields>
+      <libsource lib="SYNCHRO_Library" part="ESP32-S3-WROOM-1-N8R8" description="Bluetooth, WiFi 802.11b/g/n, Bluetooth v5.0 Transceiver Module 2.4GHz PCB Trace Surface Mount"/>
+      <property name="MF" value="Espressif Systems"/>
+      <property name="PACKAGE" value="SMD-41 Espressif Systems"/>
+      <property name="PRICE" value="None"/>
+      <property name="Package" value="NON STANDARD Espressif Systems"/>
+      <property name="Check_prices" value="https://www.snapeda.com/parts/ESP32-S3-WROOM-1-N8R8/Espressif+Systems/view-part/?ref=eda"/>
+      <property name="Price" value="None"/>
+      <property name="SnapEDA_Link" value="https://www.snapeda.com/parts/ESP32-S3-WROOM-1-N8R8/Espressif+Systems/view-part/?ref=snap"/>
+      <property name="MP" value="ESP32-S3-WROOM-1-N8R8"/>
+      <property name="Purchase-URL" value="https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=8936581&amp;manufacturer=Espressif Systems&amp;part_name=ESP32-S3-WROOM-1-N8R8&amp;search_term=esp32 s3 wroom 1"/>
+      <property name="Availability" value="In Stock"/>
+      <property name="AVAILABILITY" value="In Stock"/>
+      <property name="PURCHASE-URL" value="https://pricing.snapeda.com/search/part/ESP32S3WROOM1N8R8/?ref=eda"/>
+      <property name="Sheetname" value="SYNCHRO_Zentrale"/>
+      <property name="Sheetfile" value="SYNCHRO_Zentrale.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5cc079a1-73d1-4b1e-b23b-554e5d614140</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="36"/>
+            <pin num="37"/>
+            <pin num="27"/>
+            <pin num="39"/>
+            <pin num="38"/>
+            <pin num="15"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="12"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="2"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="23"/>
+            <pin num="28"/>
+            <pin num="29"/>
+            <pin num="30"/>
+            <pin num="31"/>
+            <pin num="32"/>
+            <pin num="33"/>
+            <pin num="34"/>
+            <pin num="35"/>
+            <pin num="26"/>
+            <pin num="16"/>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="1"/>
+            <pin num="40"/>
+            <pin num="41_1"/>
+            <pin num="41_2"/>
+            <pin num="41_3"/>
+            <pin num="41_4"/>
+            <pin num="41_5"/>
+            <pin num="41_6"/>
+            <pin num="41_7"/>
+            <pin num="41_8"/>
+            <pin num="41_9"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Device" part="C">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="D_Schottky">
+      <description>Schottky diode</description>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_Schottky</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Schottky diode</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="LED">
+      <description>Light emitting diode</description>
+      <footprints>
+        <fp>LED*</fp>
+        <fp>LED_SMD:*</fp>
+        <fp>LED_THT:*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">LED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Light emitting diode</field>
+        <field name="Sim.Pins">1=K 2=A</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SYNCHRO_Library" part="694106301002">
+      <description>WR-DCPJ_THT_R/A_Plastic DCPowerJack_THT_R/A_Plastic_CenterPin_ 2.0</description>
+      <docs>https://www.we-online.com/catalog/datasheet/694106301002.pdf</docs>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">694106301002</field>
+        <field name="Footprint">SYNCHRO_Library:694106301002</field>
+        <field name="Datasheet">https://www.we-online.com/catalog/datasheet/694106301002.pdf</field>
+        <field name="Description">WR-DCPJ_THT_R/A_Plastic DCPowerJack_THT_R/A_Plastic_CenterPin_ 2.0</field>
+        <field name="Height">11</field>
+        <field name="Mouser Part Number">710-694106301002</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Wurth-Elektronik/694106301002?qs=a9WhcLg8qCwOEkcI62k5mA%3D%3D</field>
+        <field name="Manufacturer_Name">Wurth Elektronik</field>
+        <field name="Manufacturer_Part_Number">694106301002</field>
+      </fields>
+      <pins>
+        <pin num="1" name="POWER" type="passive"/>
+        <pin num="2" name="GND_1" type="passive"/>
+        <pin num="3" name="GND_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SYNCHRO_Library" part="AZ1117CH-3.3TRG1">
+      <description>1.35A 3.3V LDO Reg. Current Limit SOT223 DiodesZetex AZ1117CH-3.3TRG1, LDO Voltage Regulator, 0.8A, 3.3 V +/-1%, maximum of 15 Vin, 3-Pin SOT-223</description>
+      <docs>https://www.diodes.com//assets/Datasheets/AZ1117C.pdf</docs>
+      <fields>
+        <field name="Reference">IC</field>
+        <field name="Value">AZ1117CH-3.3TRG1</field>
+        <field name="Footprint">SYNCHRO_Library:SOT230P700X180-4N</field>
+        <field name="Datasheet">https://www.diodes.com//assets/Datasheets/AZ1117C.pdf</field>
+        <field name="Description">1.35A 3.3V LDO Reg. Current Limit SOT223 DiodesZetex AZ1117CH-3.3TRG1, LDO Voltage Regulator, 0.8A, 3.3 V +/-1%, maximum of 15 Vin, 3-Pin SOT-223</field>
+        <field name="Height">1.8</field>
+        <field name="Mouser Part Number">621-AZ1117CH-3.3TRG1</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/AZ1117CH-3.3TRG1?qs=FKu9oBikfSm7ntaG6olPSQ%3D%3D</field>
+        <field name="Manufacturer_Name">Diodes Incorporated</field>
+        <field name="Manufacturer_Part_Number">AZ1117CH-3.3TRG1</field>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="OUTPUT" type="passive"/>
+        <pin num="3" name="INPUT" type="passive"/>
+        <pin num="4" name="VOUT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SYNCHRO_Library" part="B4B-XH-A_LF__SN_">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">B4B-XH-A_LF__SN_</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="MF"/>
+        <field name="MAXIMUM_PACKAGE_HEIGHT"/>
+        <field name="Package"/>
+        <field name="Price"/>
+        <field name="Check_prices"/>
+        <field name="STANDARD"/>
+        <field name="PARTREV"/>
+        <field name="SnapEDA_Link"/>
+        <field name="MP"/>
+        <field name="Availability"/>
+        <field name="MANUFACTURER"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SYNCHRO_Library" part="ESP32-S3-WROOM-1-N8R8">
+      <description>Bluetooth, WiFi 802.11b/g/n, Bluetooth v5.0 Transceiver Module 2.4GHz PCB Trace Surface Mount</description>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">ESP32-S3-WROOM-1-N8R8</field>
+        <field name="Footprint">SYNCHRO_Library:ESP32S3WROOM1N8R8</field>
+        <field name="Datasheet"/>
+        <field name="Description">Bluetooth, WiFi 802.11b/g/n, Bluetooth v5.0 Transceiver Module 2.4GHz PCB Trace Surface Mount</field>
+        <field name="MF">Espressif Systems</field>
+        <field name="PACKAGE">SMD-41 Espressif Systems</field>
+        <field name="PRICE">None</field>
+        <field name="Package">NON STANDARD Espressif Systems</field>
+        <field name="Check_prices">https://www.snapeda.com/parts/ESP32-S3-WROOM-1-N8R8/Espressif+Systems/view-part/?ref=eda</field>
+        <field name="Price">None</field>
+        <field name="SnapEDA_Link">https://www.snapeda.com/parts/ESP32-S3-WROOM-1-N8R8/Espressif+Systems/view-part/?ref=snap</field>
+        <field name="MP">ESP32-S3-WROOM-1-N8R8</field>
+        <field name="Purchase-URL">https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=8936581&amp;manufacturer=Espressif Systems&amp;part_name=ESP32-S3-WROOM-1-N8R8&amp;search_term=esp32 s3 wroom 1</field>
+        <field name="Availability">In Stock</field>
+        <field name="AVAILABILITY">In Stock</field>
+        <field name="PURCHASE-URL">https://pricing.snapeda.com/search/part/ESP32S3WROOM1N8R8/?ref=eda</field>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="3V3" type="power_in"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="IO4" type="bidirectional"/>
+        <pin num="5" name="IO5" type="bidirectional"/>
+        <pin num="6" name="IO6" type="bidirectional"/>
+        <pin num="7" name="IO7" type="bidirectional"/>
+        <pin num="8" name="IO15" type="bidirectional"/>
+        <pin num="9" name="IO16" type="bidirectional"/>
+        <pin num="10" name="IO17" type="bidirectional"/>
+        <pin num="11" name="IO18" type="bidirectional"/>
+        <pin num="12" name="IO8" type="bidirectional"/>
+        <pin num="13" name="IO19" type="bidirectional"/>
+        <pin num="14" name="IO20" type="bidirectional"/>
+        <pin num="15" name="IO3" type="bidirectional"/>
+        <pin num="16" name="IO46" type="bidirectional"/>
+        <pin num="17" name="IO9" type="bidirectional"/>
+        <pin num="18" name="IO10" type="bidirectional"/>
+        <pin num="19" name="IO11" type="bidirectional"/>
+        <pin num="20" name="IO12" type="bidirectional"/>
+        <pin num="21" name="IO13" type="bidirectional"/>
+        <pin num="22" name="IO14" type="bidirectional"/>
+        <pin num="23" name="IO21" type="bidirectional"/>
+        <pin num="24" name="IO47" type="bidirectional"/>
+        <pin num="25" name="IO48" type="bidirectional"/>
+        <pin num="26" name="IO45" type="bidirectional"/>
+        <pin num="27" name="IO0" type="bidirectional"/>
+        <pin num="28" name="IO35" type="bidirectional"/>
+        <pin num="29" name="IO36" type="bidirectional"/>
+        <pin num="30" name="IO37" type="bidirectional"/>
+        <pin num="31" name="IO38" type="bidirectional"/>
+        <pin num="32" name="IO39" type="bidirectional"/>
+        <pin num="33" name="IO40" type="bidirectional"/>
+        <pin num="34" name="IO41" type="bidirectional"/>
+        <pin num="35" name="IO42" type="bidirectional"/>
+        <pin num="36" name="RXD0" type="bidirectional"/>
+        <pin num="37" name="TXD0" type="bidirectional"/>
+        <pin num="38" name="IO2" type="bidirectional"/>
+        <pin num="39" name="IO1" type="bidirectional"/>
+        <pin num="40" name="GND" type="power_in"/>
+        <pin num="41_1" name="GND" type="power_in"/>
+        <pin num="41_2" name="GND" type="power_in"/>
+        <pin num="41_3" name="GND" type="power_in"/>
+        <pin num="41_4" name="GND" type="power_in"/>
+        <pin num="41_5" name="GND" type="power_in"/>
+        <pin num="41_6" name="GND" type="power_in"/>
+        <pin num="41_7" name="GND" type="power_in"/>
+        <pin num="41_8" name="GND" type="power_in"/>
+        <pin num="41_9" name="GND" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="SYNCHRO_Library" part="GSB22120RSKEU">
+      <description>USB 2.0, Type B, Receptacle, Right Angle, 4 Pins, Shell Kink with Nickel Plating, 30μin Gold, Dip 2.55mm, Ivory High Temperature Housing, Tray Packaging</description>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">GSB22120RSKEU</field>
+        <field name="Footprint">SYNCHRO_Library:AMPHENOL_GSB22120RSKEU</field>
+        <field name="Datasheet"/>
+        <field name="Description">USB 2.0, Type B, Receptacle, Right Angle, 4 Pins, Shell Kink with Nickel Plating, 30μin Gold, Dip 2.55mm, Ivory High Temperature Housing, Tray Packaging</field>
+        <field name="MF">Amphenol FCI</field>
+        <field name="MAXIMUM_PACKAGE_HEIGHT">11.25mm</field>
+        <field name="Package">None</field>
+        <field name="Price">None</field>
+        <field name="Check_prices">https://www.snapeda.com/parts/GSB22120RSKEU/Amphenol/view-part/?ref=eda</field>
+        <field name="STANDARD">Manufacturer Recommendations</field>
+        <field name="PARTREV">E</field>
+        <field name="SnapEDA_Link">https://www.snapeda.com/parts/GSB22120RSKEU/Amphenol/view-part/?ref=snap</field>
+        <field name="MP">GSB22120RSKEU</field>
+        <field name="Purchase-URL">https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=4877156&amp;manufacturer=Amphenol FCI&amp;part_name=GSB22120RSKEU&amp;search_term=gsb22120rskeu</field>
+        <field name="Availability">In Stock</field>
+        <field name="MANUFACTURER">Amphenol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VCC" type="power_in"/>
+        <pin num="2" name="D-" type="bidirectional"/>
+        <pin num="3" name="D+" type="bidirectional"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="SH1" name="SHIELD" type="passive"/>
+        <pin num="SH2" name="SHIELD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SYNCHRO_Library" part="MC74VHCT541ADWR2G">
+      <description>High Speed: tPD = 5.4ns (Typ) at VCC = 5V; Low Noise: VOLP = 1.6V (Max); Balanced Propagation Delays; TTL-Compatible Inputs: VIL = 0.8V; VIH = 2.0V; ESD Performance: HBM &gt; 2000V; Machine Model &gt; 200V; Designed for 4.5V to 5.5V Operating Range; Latchup Performance Exceeds 300mA; Chip Complexity: 134 FETs or 33.5 Equivalent Gates; Low Power Dissipation: ICC = 4A (Max) at TA = 25 C; Pin and Function Compatible with Other Standard Logic Families; Power Down Protection Provided on Inputs and Outputs; Pb-Free Pa</description>
+      <docs>https://www.onsemi.com/pub/Collateral/MC74VHC541-D.PDF</docs>
+      <fields>
+        <field name="Reference">IC</field>
+        <field name="Value">MC74VHCT541ADWR2G</field>
+        <field name="Footprint">SYNCHRO_Library:SOIC127P1030X265-20N</field>
+        <field name="Datasheet">https://www.onsemi.com/pub/Collateral/MC74VHC541-D.PDF</field>
+        <field name="Description">High Speed: tPD = 5.4ns (Typ) at VCC = 5V; Low Noise: VOLP = 1.6V (Max); Balanced Propagation Delays; TTL-Compatible Inputs: VIL = 0.8V; VIH = 2.0V; ESD Performance: HBM &gt; 2000V; Machine Model &gt; 200V; Designed for 4.5V to 5.5V Operating Range; Latchup Performance Exceeds 300mA; Chip Complexity: 134 FETs or 33.5 Equivalent Gates; Low Power Dissipation: ICC = 4A (Max) at TA = 25 C; Pin and Function Compatible with Other Standard Logic Families; Power Down Protection Provided on Inputs and Outputs; Pb-Free Pa</field>
+        <field name="Height">2.65</field>
+        <field name="Mouser Part Number"/>
+        <field name="Mouser Price/Stock"/>
+        <field name="Manufacturer_Name">onsemi</field>
+        <field name="Manufacturer_Part_Number">MC74VHCT541ADWR2G</field>
+      </fields>
+      <pins>
+        <pin num="1" name="~{OE1}" type="passive"/>
+        <pin num="2" name="A1" type="passive"/>
+        <pin num="3" name="A2" type="passive"/>
+        <pin num="4" name="A3" type="passive"/>
+        <pin num="5" name="A4" type="passive"/>
+        <pin num="6" name="A5" type="passive"/>
+        <pin num="7" name="A6" type="passive"/>
+        <pin num="8" name="A7" type="passive"/>
+        <pin num="9" name="A8" type="passive"/>
+        <pin num="10" name="GND" type="passive"/>
+        <pin num="11" name="Y8" type="passive"/>
+        <pin num="12" name="Y7" type="passive"/>
+        <pin num="13" name="Y6" type="passive"/>
+        <pin num="14" name="Y5" type="passive"/>
+        <pin num="15" name="Y4" type="passive"/>
+        <pin num="16" name="Y3" type="passive"/>
+        <pin num="17" name="Y2" type="passive"/>
+        <pin num="18" name="Y1" type="passive"/>
+        <pin num="19" name="~{OE2}" type="passive"/>
+        <pin num="20" name="VCC" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="SYNCHRO_Library" part="R-78E3.3-0.5">
+      <description>Recom Switching Regulator, 6 - 28V dc Input, 3.3V dc Output, 0.5A | RECOM Power Inc. R-78E3.3-0.5</description>
+      <fields>
+        <field name="Reference">PS</field>
+        <field name="Value">R-78E3.3-0.5</field>
+        <field name="Footprint">SYNCHRO_Library:CONV_R-78E3.3-0.5</field>
+        <field name="Datasheet"/>
+        <field name="Description">Recom Switching Regulator, 6 - 28V dc Input, 3.3V dc Output, 0.5A | RECOM Power Inc. R-78E3.3-0.5</field>
+        <field name="MF">Recom Power</field>
+        <field name="MAXIMUM_PACKAGE_HEIGHT">10.40mm</field>
+        <field name="Package">SIP-3 Recom Power</field>
+        <field name="Price">None</field>
+        <field name="Check_prices">https://www.snapeda.com/parts/R-78E3.3-0.5/Recom+Power/view-part/?ref=eda</field>
+        <field name="STANDARD">Manufacturer Recommendations</field>
+        <field name="PARTREV">4</field>
+        <field name="SnapEDA_Link">https://www.snapeda.com/parts/R-78E3.3-0.5/Recom+Power/view-part/?ref=snap</field>
+        <field name="MP">R-78E3.3-0.5</field>
+        <field name="Purchase-URL">https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=229066&amp;manufacturer=Recom Power&amp;part_name=R-78E3.3-0.5&amp;search_term=r-78e3.3-0.5</field>
+        <field name="Availability">In Stock</field>
+        <field name="MANUFACTURER">RECOM</field>
+      </fields>
+      <pins>
+        <pin num="1" name="+VIN" type="input"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="+VOUT" type="output"/>
+      </pins>
+    </libpart>
+    <libpart lib="SYNCHRO_Library" part="R-78E5.0-1.0">
+      <description>Non-Isolated DC/DC Converters 8-28Vin 5V 1.0A THRU</description>
+      <docs>http://www.recom-power.com/pdf/Innoline/R-78Exx-1.0.pdf</docs>
+      <fields>
+        <field name="Reference">PS</field>
+        <field name="Value">R-78E5.0-1.0</field>
+        <field name="Footprint">SYNCHRO_Library:R78E5010</field>
+        <field name="Datasheet">http://www.recom-power.com/pdf/Innoline/R-78Exx-1.0.pdf</field>
+        <field name="Description">Non-Isolated DC/DC Converters 8-28Vin 5V 1.0A THRU</field>
+        <field name="Height">10.4</field>
+        <field name="Mouser Part Number">919-R-78E5.0-1.0</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/RECOM-Power/R-78E5.0-1.0?qs=T0XSgvH75d4EsZCU9I5HVA%3D%3D</field>
+        <field name="Manufacturer_Name">RECOM Power</field>
+        <field name="Manufacturer_Part_Number">R-78E5.0-1.0</field>
+      </fields>
+      <pins>
+        <pin num="1" name="+VIN" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="+VOUT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Switch" part="SW_Push">
+      <description>Push button switch, generic, two pins</description>
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">SW_Push</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Push button switch, generic, two pins</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Device">
+      <uri>${KICAD10_SYMBOL_DIR}/Device.kicad_sym</uri>
+    </library>
+    <library logical="SYNCHRO_Library">
+      <uri>C:/Users/jonas/Desktop/SYNCHRO/Hardware/Library/Symbol/SYNCHRO_Library.kicad_sym</uri>
+    </library>
+    <library logical="Switch">
+      <uri>${KICAD10_SYMBOL_DIR}/Switch.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="+3.3V" class="+3.3V,Default">
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="PS1" pin="3" pinfunction="+VOUT_3" pintype="output"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="SW1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="EN_3" pintype="input"/>
+    </net>
+    <net code="2" name="+5V_Z" class="+5V_Z,Default">
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="IC1" pin="20" pinfunction="VCC_20" pintype="passive"/>
+      <node ref="IC2" pin="20" pinfunction="VCC_20" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J7" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J8" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J9" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="PS2" pin="3" pinfunction="+VOUT_3" pintype="passive"/>
+      <node ref="R12" pin="2" pintype="passive"/>
+    </net>
+    <net code="3" name="/DCC_Signal_A_1" class="Default">
+      <node ref="IC1" pin="18" pinfunction="Y1_18" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="4" name="/DCC_Signal_A_2" class="Default">
+      <node ref="IC1" pin="17" pinfunction="Y2_17" pintype="passive"/>
+      <node ref="J3" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="5" name="/DCC_Signal_A_3" class="Default">
+      <node ref="IC1" pin="16" pinfunction="Y3_16" pintype="passive"/>
+      <node ref="J4" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="6" name="/DCC_Signal_A_4" class="Default">
+      <node ref="IC1" pin="15" pinfunction="Y4_15" pintype="passive"/>
+      <node ref="J5" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="7" name="/DCC_Signal_A_5" class="Default">
+      <node ref="IC1" pin="14" pinfunction="Y5_14" pintype="passive"/>
+      <node ref="J6" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="8" name="/DCC_Signal_A_6" class="Default">
+      <node ref="IC1" pin="13" pinfunction="Y6_13" pintype="passive"/>
+      <node ref="J7" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="9" name="/DCC_Signal_A_7" class="Default">
+      <node ref="IC1" pin="12" pinfunction="Y7_12" pintype="passive"/>
+      <node ref="J8" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="10" name="/DCC_Signal_A_8" class="Default">
+      <node ref="IC1" pin="11" pinfunction="Y8_11" pintype="passive"/>
+      <node ref="J9" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="11" name="/DCC_Signal_B_1" class="Default">
+      <node ref="IC2" pin="18" pinfunction="Y1_18" pintype="passive"/>
+      <node ref="J2" pin="3" pinfunction="3_3" pintype="passive"/>
+    </net>
+    <net code="12" name="/DCC_Signal_B_2" class="Default">
+      <node ref="IC2" pin="17" pinfunction="Y2_17" pintype="passive"/>
+      <node ref="J3" pin="3" pinfunction="3_3" pintype="passive"/>
+    </net>
+    <net code="13" name="/DCC_Signal_B_3" class="Default">
+      <node ref="IC2" pin="16" pinfunction="Y3_16" pintype="passive"/>
+      <node ref="J4" pin="3" pinfunction="3_3" pintype="passive"/>
+    </net>
+    <net code="14" name="/DCC_Signal_B_4" class="Default">
+      <node ref="IC2" pin="15" pinfunction="Y4_15" pintype="passive"/>
+      <node ref="J5" pin="3" pinfunction="3_3" pintype="passive"/>
+    </net>
+    <net code="15" name="/DCC_Signal_B_5" class="Default">
+      <node ref="IC2" pin="14" pinfunction="Y5_14" pintype="passive"/>
+      <node ref="J6" pin="3" pinfunction="3_3" pintype="passive"/>
+    </net>
+    <net code="16" name="/DCC_Signal_B_6" class="Default">
+      <node ref="IC2" pin="13" pinfunction="Y6_13" pintype="passive"/>
+      <node ref="J7" pin="3" pinfunction="3_3" pintype="passive"/>
+    </net>
+    <net code="17" name="/DCC_Signal_B_7" class="Default">
+      <node ref="IC2" pin="12" pinfunction="Y7_12" pintype="passive"/>
+      <node ref="J8" pin="3" pinfunction="3_3" pintype="passive"/>
+    </net>
+    <net code="18" name="/DCC_Signal_B_8" class="Default">
+      <node ref="IC2" pin="11" pinfunction="Y8_11" pintype="passive"/>
+      <node ref="J9" pin="3" pinfunction="3_3" pintype="passive"/>
+    </net>
+    <net code="19" name="/IO6" class="Default">
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="SW3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="IO6_6" pintype="bidirectional"/>
+    </net>
+    <net code="20" name="/IO7" class="Default">
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="SW4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="IO7_7" pintype="bidirectional"/>
+    </net>
+    <net code="21" name="/IO8" class="Default">
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="SW5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="IO8_12" pintype="bidirectional"/>
+    </net>
+    <net code="22" name="/IO9" class="Default">
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="SW6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="17" pinfunction="IO9_17" pintype="bidirectional"/>
+    </net>
+    <net code="23" name="/IO10" class="Default">
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="U1" pin="18" pinfunction="IO10_18" pintype="bidirectional"/>
+    </net>
+    <net code="24" name="/IO11" class="Default">
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="U1" pin="19" pinfunction="IO11_19" pintype="bidirectional"/>
+    </net>
+    <net code="25" name="/IO12" class="Default">
+      <node ref="R9" pin="2" pintype="passive"/>
+      <node ref="U1" pin="20" pinfunction="IO12_20" pintype="bidirectional"/>
+    </net>
+    <net code="26" name="/IO13" class="Default">
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="U1" pin="21" pinfunction="IO13_21" pintype="bidirectional"/>
+    </net>
+    <net code="27" name="/USB+" class="USB,Default">
+      <node ref="J1" pin="3" pinfunction="D+_3" pintype="bidirectional"/>
+      <node ref="U1" pin="14" pinfunction="IO20_14" pintype="bidirectional"/>
+    </net>
+    <net code="28" name="/USB-" class="USB,Default">
+      <node ref="J1" pin="2" pinfunction="D-_2" pintype="bidirectional"/>
+      <node ref="U1" pin="13" pinfunction="IO19_13" pintype="bidirectional"/>
+    </net>
+    <net code="29" name="/Z_Out_DCC_Signal_A" class="Default">
+      <node ref="IC1" pin="2" pinfunction="A1_2" pintype="passive"/>
+      <node ref="IC1" pin="3" pinfunction="A2_3" pintype="passive"/>
+      <node ref="IC1" pin="4" pinfunction="A3_4" pintype="passive"/>
+      <node ref="IC1" pin="5" pinfunction="A4_5" pintype="passive"/>
+      <node ref="IC1" pin="6" pinfunction="A5_6" pintype="passive"/>
+      <node ref="IC1" pin="7" pinfunction="A6_7" pintype="passive"/>
+      <node ref="IC1" pin="8" pinfunction="A7_8" pintype="passive"/>
+      <node ref="IC1" pin="9" pinfunction="A8_9" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="IO4_4" pintype="bidirectional"/>
+    </net>
+    <net code="30" name="/Z_Out_DCC_Signal_B" class="Default">
+      <node ref="IC2" pin="2" pinfunction="A1_2" pintype="passive"/>
+      <node ref="IC2" pin="3" pinfunction="A2_3" pintype="passive"/>
+      <node ref="IC2" pin="4" pinfunction="A3_4" pintype="passive"/>
+      <node ref="IC2" pin="5" pinfunction="A4_5" pintype="passive"/>
+      <node ref="IC2" pin="6" pinfunction="A5_6" pintype="passive"/>
+      <node ref="IC2" pin="7" pinfunction="A6_7" pintype="passive"/>
+      <node ref="IC2" pin="8" pinfunction="A7_8" pintype="passive"/>
+      <node ref="IC2" pin="9" pinfunction="A8_9" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="IO5_5" pintype="bidirectional"/>
+    </net>
+    <net code="31" name="GND" class="GND,Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="D2" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D3" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D4" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D5" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D6" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="D7" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="IC1" pin="1" pinfunction="~{OE1}_1" pintype="passive"/>
+      <node ref="IC1" pin="10" pinfunction="GND_10" pintype="passive"/>
+      <node ref="IC1" pin="19" pinfunction="~{OE2}_19" pintype="passive"/>
+      <node ref="IC2" pin="1" pinfunction="~{OE1}_1" pintype="passive"/>
+      <node ref="IC2" pin="10" pinfunction="GND_10" pintype="passive"/>
+      <node ref="IC2" pin="19" pinfunction="~{OE2}_19" pintype="passive"/>
+      <node ref="IC3" pin="1" pinfunction="GND_1" pintype="passive"/>
+      <node ref="J1" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="J1" pin="SH1" pinfunction="SHIELD_SH1" pintype="passive"/>
+      <node ref="J1" pin="SH2" pinfunction="SHIELD_SH2" pintype="passive"/>
+      <node ref="J10" pin="2" pinfunction="GND_1_2" pintype="passive"/>
+      <node ref="J10" pin="3" pinfunction="GND_2_3" pintype="passive"/>
+      <node ref="J2" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="J3" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="J4" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="J5" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="J6" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="J7" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="J8" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="J9" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="PS1" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="PS2" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="SW1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="SW2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="SW3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="SW4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="SW5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="SW6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="GND_1" pintype="power_in"/>
+      <node ref="U1" pin="40" pinfunction="GND_40" pintype="power_in"/>
+      <node ref="U1" pin="41_1" pinfunction="GND_41_1" pintype="power_in"/>
+      <node ref="U1" pin="41_2" pinfunction="GND_41_2" pintype="power_in"/>
+      <node ref="U1" pin="41_3" pinfunction="GND_41_3" pintype="power_in"/>
+      <node ref="U1" pin="41_4" pinfunction="GND_41_4" pintype="power_in"/>
+      <node ref="U1" pin="41_5" pinfunction="GND_41_5" pintype="power_in"/>
+      <node ref="U1" pin="41_6" pinfunction="GND_41_6" pintype="power_in"/>
+      <node ref="U1" pin="41_7" pinfunction="GND_41_7" pintype="power_in"/>
+      <node ref="U1" pin="41_8" pinfunction="GND_41_8" pintype="power_in"/>
+      <node ref="U1" pin="41_9" pinfunction="GND_41_9" pintype="power_in"/>
+    </net>
+    <net code="32" name="Net-(D1-A)" class="+3.3V,Default">
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="IC3" pin="2" pinfunction="OUTPUT_2" pintype="passive"/>
+      <node ref="IC3" pin="4" pinfunction="VOUT_4" pintype="passive"/>
+    </net>
+    <net code="33" name="Net-(D2-A)" class="Default">
+      <node ref="D2" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+    </net>
+    <net code="34" name="Net-(D3-A)" class="Default">
+      <node ref="D3" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+    </net>
+    <net code="35" name="Net-(D4-A)" class="Default">
+      <node ref="D4" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R9" pin="1" pintype="passive"/>
+    </net>
+    <net code="36" name="Net-(D5-A)" class="Default">
+      <node ref="D5" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R10" pin="1" pintype="passive"/>
+    </net>
+    <net code="37" name="Net-(D6-A)" class="Default">
+      <node ref="D6" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+    </net>
+    <net code="38" name="Net-(D7-A)" class="Default">
+      <node ref="D7" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+    </net>
+    <net code="39" name="Net-(IC3-INPUT)" class="+5V_Z,Default">
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="IC3" pin="3" pinfunction="INPUT_3" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="VCC_1" pintype="power_in"/>
+    </net>
+    <net code="40" name="Net-(J10-POWER)" class="+5V_Z,Default">
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="J10" pin="1" pinfunction="POWER_1" pintype="passive"/>
+      <node ref="PS1" pin="1" pinfunction="+VIN_1" pintype="input"/>
+      <node ref="PS2" pin="1" pinfunction="+VIN_1" pintype="passive"/>
+    </net>
+    <net code="41" name="Net-(U1-3V3)" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="3V3_2" pintype="power_in"/>
+    </net>
+    <net code="42" name="Net-(U1-IO0)" class="Default">
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="SW2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="27" pinfunction="IO0_27" pintype="bidirectional"/>
+    </net>
+    <net code="43" name="unconnected-(U1-IO1-Pad39)" class="Default">
+      <node ref="U1" pin="39" pinfunction="IO1_39" pintype="bidirectional"/>
+    </net>
+    <net code="44" name="unconnected-(U1-IO2-Pad38)" class="Default">
+      <node ref="U1" pin="38" pinfunction="IO2_38" pintype="bidirectional"/>
+    </net>
+    <net code="45" name="unconnected-(U1-IO3-Pad15)" class="Default">
+      <node ref="U1" pin="15" pinfunction="IO3_15" pintype="bidirectional"/>
+    </net>
+    <net code="46" name="unconnected-(U1-IO14-Pad22)" class="Default">
+      <node ref="U1" pin="22" pinfunction="IO14_22" pintype="bidirectional"/>
+    </net>
+    <net code="47" name="unconnected-(U1-IO15-Pad8)" class="Default">
+      <node ref="U1" pin="8" pinfunction="IO15_8" pintype="bidirectional"/>
+    </net>
+    <net code="48" name="unconnected-(U1-IO16-Pad9)" class="Default">
+      <node ref="U1" pin="9" pinfunction="IO16_9" pintype="bidirectional"/>
+    </net>
+    <net code="49" name="unconnected-(U1-IO17-Pad10)" class="Default">
+      <node ref="U1" pin="10" pinfunction="IO17_10" pintype="bidirectional"/>
+    </net>
+    <net code="50" name="unconnected-(U1-IO18-Pad11)" class="Default">
+      <node ref="U1" pin="11" pinfunction="IO18_11" pintype="bidirectional"/>
+    </net>
+    <net code="51" name="unconnected-(U1-IO21-Pad23)" class="Default">
+      <node ref="U1" pin="23" pinfunction="IO21_23" pintype="bidirectional"/>
+    </net>
+    <net code="52" name="unconnected-(U1-IO35-Pad28)" class="Default">
+      <node ref="U1" pin="28" pinfunction="IO35_28" pintype="bidirectional"/>
+    </net>
+    <net code="53" name="unconnected-(U1-IO36-Pad29)" class="Default">
+      <node ref="U1" pin="29" pinfunction="IO36_29" pintype="bidirectional"/>
+    </net>
+    <net code="54" name="unconnected-(U1-IO37-Pad30)" class="Default">
+      <node ref="U1" pin="30" pinfunction="IO37_30" pintype="bidirectional"/>
+    </net>
+    <net code="55" name="unconnected-(U1-IO38-Pad31)" class="Default">
+      <node ref="U1" pin="31" pinfunction="IO38_31" pintype="bidirectional"/>
+    </net>
+    <net code="56" name="unconnected-(U1-IO39-Pad32)" class="Default">
+      <node ref="U1" pin="32" pinfunction="IO39_32" pintype="bidirectional"/>
+    </net>
+    <net code="57" name="unconnected-(U1-IO40-Pad33)" class="Default">
+      <node ref="U1" pin="33" pinfunction="IO40_33" pintype="bidirectional"/>
+    </net>
+    <net code="58" name="unconnected-(U1-IO41-Pad34)" class="Default">
+      <node ref="U1" pin="34" pinfunction="IO41_34" pintype="bidirectional"/>
+    </net>
+    <net code="59" name="unconnected-(U1-IO42-Pad35)" class="Default">
+      <node ref="U1" pin="35" pinfunction="IO42_35" pintype="bidirectional"/>
+    </net>
+    <net code="60" name="unconnected-(U1-IO45-Pad26)" class="Default">
+      <node ref="U1" pin="26" pinfunction="IO45_26" pintype="bidirectional"/>
+    </net>
+    <net code="61" name="unconnected-(U1-IO46-Pad16)" class="Default">
+      <node ref="U1" pin="16" pinfunction="IO46_16" pintype="bidirectional"/>
+    </net>
+    <net code="62" name="unconnected-(U1-IO47-Pad24)" class="Default">
+      <node ref="U1" pin="24" pinfunction="IO47_24" pintype="bidirectional"/>
+    </net>
+    <net code="63" name="unconnected-(U1-IO48-Pad25)" class="Default">
+      <node ref="U1" pin="25" pinfunction="IO48_25" pintype="bidirectional"/>
+    </net>
+    <net code="64" name="unconnected-(U1-RXD0-Pad36)" class="Default">
+      <node ref="U1" pin="36" pinfunction="RXD0_36" pintype="bidirectional"/>
+    </net>
+    <net code="65" name="unconnected-(U1-TXD0-Pad37)" class="Default">
+      <node ref="U1" pin="37" pinfunction="TXD0_37" pintype="bidirectional"/>
+    </net>
+  </nets>
+</export>

@@ -1,0 +1,1029 @@
+{
+  "board": "C:\\Users\\jonas\\Desktop\\SYNCHRO\\Hardware\\SYNCHRO_Zentrale\\SYNCHRO_Zentrale.kicad_pcb",
+  "timestamp": "2026-11-29T22:47:11",
+  "total_violations": 99,
+  "violation_counts": {
+    "clearance": 24,
+    "drill_out_of_range": 12,
+    "starved_thermal": 5,
+    "solder_mask_bridge": 24,
+    "silk_edge_clearance": 6,
+    "lib_footprint_issues": 16,
+    "silk_overlap": 11,
+    "silk_over_copper": 1
+  },
+  "severity_counts": {
+    "error": 65,
+    "warning": 34,
+    "info": 0
+  },
+  "violations": [
+    {
+      "type": "clearance",
+      "severity": "error",
+      "message": "Freiraum-Versto\u00df ( Freiraum 0.2000 mm; tats\u00e4chlich 0.0500 mm)",
+      "location": {
+        "x": 115.44,
+        "y": 41.09,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "clearance",
+      "severity": "error",
+      "message": "Freiraum-Versto\u00df ( Freiraum 0.2000 mm; tats\u00e4chlich 0.0500 mm)",
+      "location": {
+        "x": 115.44,
+        "y": 41.09,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "clearance",
+      "severity": "error",
+      "message": "Freiraum-Versto\u00df ( Freiraum 0.2000 mm; tats\u00e4chlich 0.0500 mm)",
+      "location": {
+        "x": 116.84,
+        "y": 41.09,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "clearance",
+      "severity": "error",
+      "message": "Freiraum-Versto\u00df ( Freiraum 0.2000 mm; tats\u00e4chlich 0.0500 mm)",
+      "location": {
+        "x": 114.04,
+        "y": 42.49,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "clearance",
+      "severity": "error",
+      "message": "Freiraum-Versto\u00df ( Freiraum 0.2000 mm; tats\u00e4chlich 0.0500 mm)",
+      "location": {
+        "x": 115.44,
+        "y": 42.49,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "clearance",
+      "severity": "error",
+      "message": "Freiraum-Versto\u00df ( Freiraum 0.2000 mm; tats\u00e4chlich 0.0500 mm)",
+      "location": {
+        "x": 115.44,
+        "y": 42.49,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "clearance",
+      "severity": "error",
+      "message": "Freiraum-Versto\u00df ( Freiraum 0.2000 mm; tats\u00e4chlich 0.0500 mm)",
+      "location": {
+        "x": 116.84,
+        "y": 42.49,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "clearance",
+      "severity": "error",
+      "message": "Freiraum-Versto\u00df ( Freiraum 0.2000 mm; tats\u00e4chlich 0.0500 mm)",
+      "location": {
+        "x": 114.04,
+        "y": 39.69,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "clearance",
+      "severity": "error",
+      "message": "Freiraum-Versto\u00df ( Freiraum 0.2000 mm; tats\u00e4chlich 0.0500 mm)",
+      "location": {
+        "x": 114.04,
+        "y": 39.69,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "clearance",
+      "severity": "error",
+      "message": "Freiraum-Versto\u00df ( Freiraum 0.2000 mm; tats\u00e4chlich 0.0500 mm)",
+      "location": {
+        "x": 115.44,
+        "y": 39.69,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "clearance",
+      "severity": "error",
+      "message": "Freiraum-Versto\u00df ( Freiraum 0.2000 mm; tats\u00e4chlich 0.0500 mm)",
+      "location": {
+        "x": 115.44,
+        "y": 39.69,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "clearance",
+      "severity": "error",
+      "message": "Freiraum-Versto\u00df ( Freiraum 0.2000 mm; tats\u00e4chlich 0.0500 mm)",
+      "location": {
+        "x": 115.44,
+        "y": 40.39,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "clearance",
+      "severity": "error",
+      "message": "Freiraum-Versto\u00df ( Freiraum 0.2000 mm; tats\u00e4chlich 0.0500 mm)",
+      "location": {
+        "x": 115.44,
+        "y": 40.39,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "clearance",
+      "severity": "error",
+      "message": "Freiraum-Versto\u00df ( Freiraum 0.2000 mm; tats\u00e4chlich 0.0500 mm)",
+      "location": {
+        "x": 114.04,
+        "y": 40.39,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "clearance",
+      "severity": "error",
+      "message": "Freiraum-Versto\u00df ( Freiraum 0.2000 mm; tats\u00e4chlich 0.0500 mm)",
+      "location": {
+        "x": 116.84,
+        "y": 40.39,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "clearance",
+      "severity": "error",
+      "message": "Freiraum-Versto\u00df ( Freiraum 0.2000 mm; tats\u00e4chlich 0.0500 mm)",
+      "location": {
+        "x": 116.84,
+        "y": 40.39,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "clearance",
+      "severity": "error",
+      "message": "Freiraum-Versto\u00df ( Freiraum 0.2000 mm; tats\u00e4chlich 0.0500 mm)",
+      "location": {
+        "x": 114.04,
+        "y": 41.79,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "clearance",
+      "severity": "error",
+      "message": "Freiraum-Versto\u00df ( Freiraum 0.2000 mm; tats\u00e4chlich 0.0500 mm)",
+      "location": {
+        "x": 114.04,
+        "y": 41.79,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "clearance",
+      "severity": "error",
+      "message": "Freiraum-Versto\u00df ( Freiraum 0.2000 mm; tats\u00e4chlich 0.0500 mm)",
+      "location": {
+        "x": 115.44,
+        "y": 41.79,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "clearance",
+      "severity": "error",
+      "message": "Freiraum-Versto\u00df ( Freiraum 0.2000 mm; tats\u00e4chlich 0.0500 mm)",
+      "location": {
+        "x": 115.44,
+        "y": 41.79,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "clearance",
+      "severity": "error",
+      "message": "Freiraum-Versto\u00df ( Freiraum 0.2000 mm; tats\u00e4chlich 0.0500 mm)",
+      "location": {
+        "x": 116.84,
+        "y": 41.79,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "clearance",
+      "severity": "error",
+      "message": "Freiraum-Versto\u00df ( Freiraum 0.2000 mm; tats\u00e4chlich 0.0500 mm)",
+      "location": {
+        "x": 116.84,
+        "y": 41.79,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "clearance",
+      "severity": "error",
+      "message": "Freiraum-Versto\u00df ( Freiraum 0.2000 mm; tats\u00e4chlich 0.0500 mm)",
+      "location": {
+        "x": 116.14,
+        "y": 39.69,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "clearance",
+      "severity": "error",
+      "message": "Freiraum-Versto\u00df ( Freiraum 0.2000 mm; tats\u00e4chlich 0.0500 mm)",
+      "location": {
+        "x": 114.74,
+        "y": 41.09,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "drill_out_of_range",
+      "severity": "error",
+      "message": "Lochgr\u00f6\u00dfe au\u00dferhalb des zul\u00e4ssigen Bereichs (Einschr\u00e4nkungen aus Platinenkonfiguration min Loch 0.3000 mm; tats\u00e4chlich 0.2000 mm)",
+      "location": {
+        "x": 115.44,
+        "y": 40.39,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "drill_out_of_range",
+      "severity": "error",
+      "message": "Lochgr\u00f6\u00dfe au\u00dferhalb des zul\u00e4ssigen Bereichs (Einschr\u00e4nkungen aus Platinenkonfiguration min Loch 0.3000 mm; tats\u00e4chlich 0.2000 mm)",
+      "location": {
+        "x": 114.04,
+        "y": 40.39,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "drill_out_of_range",
+      "severity": "error",
+      "message": "Lochgr\u00f6\u00dfe au\u00dferhalb des zul\u00e4ssigen Bereichs (Einschr\u00e4nkungen aus Platinenkonfiguration min Loch 0.3000 mm; tats\u00e4chlich 0.2000 mm)",
+      "location": {
+        "x": 116.84,
+        "y": 40.39,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "drill_out_of_range",
+      "severity": "error",
+      "message": "Lochgr\u00f6\u00dfe au\u00dferhalb des zul\u00e4ssigen Bereichs (Einschr\u00e4nkungen aus Platinenkonfiguration min Loch 0.3000 mm; tats\u00e4chlich 0.2000 mm)",
+      "location": {
+        "x": 114.04,
+        "y": 41.79,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "drill_out_of_range",
+      "severity": "error",
+      "message": "Lochgr\u00f6\u00dfe au\u00dferhalb des zul\u00e4ssigen Bereichs (Einschr\u00e4nkungen aus Platinenkonfiguration min Loch 0.3000 mm; tats\u00e4chlich 0.2000 mm)",
+      "location": {
+        "x": 115.44,
+        "y": 41.79,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "drill_out_of_range",
+      "severity": "error",
+      "message": "Lochgr\u00f6\u00dfe au\u00dferhalb des zul\u00e4ssigen Bereichs (Einschr\u00e4nkungen aus Platinenkonfiguration min Loch 0.3000 mm; tats\u00e4chlich 0.2000 mm)",
+      "location": {
+        "x": 116.84,
+        "y": 41.79,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "drill_out_of_range",
+      "severity": "error",
+      "message": "Lochgr\u00f6\u00dfe au\u00dferhalb des zul\u00e4ssigen Bereichs (Einschr\u00e4nkungen aus Platinenkonfiguration min Loch 0.3000 mm; tats\u00e4chlich 0.2000 mm)",
+      "location": {
+        "x": 114.74,
+        "y": 39.69,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "drill_out_of_range",
+      "severity": "error",
+      "message": "Lochgr\u00f6\u00dfe au\u00dferhalb des zul\u00e4ssigen Bereichs (Einschr\u00e4nkungen aus Platinenkonfiguration min Loch 0.3000 mm; tats\u00e4chlich 0.2000 mm)",
+      "location": {
+        "x": 116.14,
+        "y": 39.69,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "drill_out_of_range",
+      "severity": "error",
+      "message": "Lochgr\u00f6\u00dfe au\u00dferhalb des zul\u00e4ssigen Bereichs (Einschr\u00e4nkungen aus Platinenkonfiguration min Loch 0.3000 mm; tats\u00e4chlich 0.2000 mm)",
+      "location": {
+        "x": 114.74,
+        "y": 41.09,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "drill_out_of_range",
+      "severity": "error",
+      "message": "Lochgr\u00f6\u00dfe au\u00dferhalb des zul\u00e4ssigen Bereichs (Einschr\u00e4nkungen aus Platinenkonfiguration min Loch 0.3000 mm; tats\u00e4chlich 0.2000 mm)",
+      "location": {
+        "x": 116.14,
+        "y": 41.09,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "drill_out_of_range",
+      "severity": "error",
+      "message": "Lochgr\u00f6\u00dfe au\u00dferhalb des zul\u00e4ssigen Bereichs (Einschr\u00e4nkungen aus Platinenkonfiguration min Loch 0.3000 mm; tats\u00e4chlich 0.2000 mm)",
+      "location": {
+        "x": 114.74,
+        "y": 42.49,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "drill_out_of_range",
+      "severity": "error",
+      "message": "Lochgr\u00f6\u00dfe au\u00dferhalb des zul\u00e4ssigen Bereichs (Einschr\u00e4nkungen aus Platinenkonfiguration min Loch 0.3000 mm; tats\u00e4chlich 0.2000 mm)",
+      "location": {
+        "x": 116.14,
+        "y": 42.49,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "starved_thermal",
+      "severity": "error",
+      "message": "Verbindung der W\u00e4rmefalle zur Zone unvollst\u00e4ndig (Lage F.Cu; 4 Stege zu isolierter Insel verbunden)",
+      "location": {
+        "x": 80.01,
+        "y": 20.32,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "starved_thermal",
+      "severity": "error",
+      "message": "Verbindung der W\u00e4rmefalle zur Zone unvollst\u00e4ndig (Lage F.Cu; Zone min. Steganzahl 2; tats\u00e4chlich 1)",
+      "location": {
+        "x": 80.01,
+        "y": 20.32,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "starved_thermal",
+      "severity": "error",
+      "message": "Verbindung der W\u00e4rmefalle zur Zone unvollst\u00e4ndig (Lage F.Cu; Zone min. Steganzahl 2; tats\u00e4chlich 1)",
+      "location": {
+        "x": 80.01,
+        "y": 20.32,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "starved_thermal",
+      "severity": "error",
+      "message": "Verbindung der W\u00e4rmefalle zur Zone unvollst\u00e4ndig (Lage F.Cu; Zone min. Steganzahl 2; tats\u00e4chlich 1)",
+      "location": {
+        "x": 80.01,
+        "y": 20.32,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "starved_thermal",
+      "severity": "error",
+      "message": "Verbindung der W\u00e4rmefalle zur Zone unvollst\u00e4ndig (Lage F.Cu; Zone min. Steganzahl 2; tats\u00e4chlich 1)",
+      "location": {
+        "x": 80.01,
+        "y": 20.32,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "solder_mask_bridge",
+      "severity": "error",
+      "message": "Vorderseitige L\u00f6tstopp\u00f6ffnung \u00fcber Elementen mit verschiedenen Netzen",
+      "location": {
+        "x": 115.44,
+        "y": 40.39,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "solder_mask_bridge",
+      "severity": "error",
+      "message": "Vorderseitige L\u00f6tstopp\u00f6ffnung \u00fcber Elementen mit verschiedenen Netzen",
+      "location": {
+        "x": 115.44,
+        "y": 40.39,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "solder_mask_bridge",
+      "severity": "error",
+      "message": "Vorderseitige L\u00f6tstopp\u00f6ffnung \u00fcber Elementen mit verschiedenen Netzen",
+      "location": {
+        "x": 114.04,
+        "y": 40.39,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "solder_mask_bridge",
+      "severity": "error",
+      "message": "Vorderseitige L\u00f6tstopp\u00f6ffnung \u00fcber Elementen mit verschiedenen Netzen",
+      "location": {
+        "x": 114.04,
+        "y": 40.39,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "solder_mask_bridge",
+      "severity": "error",
+      "message": "Vorderseitige L\u00f6tstopp\u00f6ffnung \u00fcber Elementen mit verschiedenen Netzen",
+      "location": {
+        "x": 116.84,
+        "y": 40.39,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "solder_mask_bridge",
+      "severity": "error",
+      "message": "Vorderseitige L\u00f6tstopp\u00f6ffnung \u00fcber Elementen mit verschiedenen Netzen",
+      "location": {
+        "x": 116.84,
+        "y": 40.39,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "solder_mask_bridge",
+      "severity": "error",
+      "message": "Vorderseitige L\u00f6tstopp\u00f6ffnung \u00fcber Elementen mit verschiedenen Netzen",
+      "location": {
+        "x": 114.04,
+        "y": 41.79,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "solder_mask_bridge",
+      "severity": "error",
+      "message": "Vorderseitige L\u00f6tstopp\u00f6ffnung \u00fcber Elementen mit verschiedenen Netzen",
+      "location": {
+        "x": 114.04,
+        "y": 41.79,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "solder_mask_bridge",
+      "severity": "error",
+      "message": "Vorderseitige L\u00f6tstopp\u00f6ffnung \u00fcber Elementen mit verschiedenen Netzen",
+      "location": {
+        "x": 115.44,
+        "y": 41.79,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "solder_mask_bridge",
+      "severity": "error",
+      "message": "Vorderseitige L\u00f6tstopp\u00f6ffnung \u00fcber Elementen mit verschiedenen Netzen",
+      "location": {
+        "x": 115.44,
+        "y": 41.79,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "solder_mask_bridge",
+      "severity": "error",
+      "message": "Vorderseitige L\u00f6tstopp\u00f6ffnung \u00fcber Elementen mit verschiedenen Netzen",
+      "location": {
+        "x": 116.84,
+        "y": 41.79,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "solder_mask_bridge",
+      "severity": "error",
+      "message": "Vorderseitige L\u00f6tstopp\u00f6ffnung \u00fcber Elementen mit verschiedenen Netzen",
+      "location": {
+        "x": 116.84,
+        "y": 41.79,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "solder_mask_bridge",
+      "severity": "error",
+      "message": "Vorderseitige L\u00f6tstopp\u00f6ffnung \u00fcber Elementen mit verschiedenen Netzen",
+      "location": {
+        "x": 114.74,
+        "y": 39.69,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "solder_mask_bridge",
+      "severity": "error",
+      "message": "Vorderseitige L\u00f6tstopp\u00f6ffnung \u00fcber Elementen mit verschiedenen Netzen",
+      "location": {
+        "x": 114.74,
+        "y": 39.69,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "solder_mask_bridge",
+      "severity": "error",
+      "message": "Vorderseitige L\u00f6tstopp\u00f6ffnung \u00fcber Elementen mit verschiedenen Netzen",
+      "location": {
+        "x": 116.14,
+        "y": 39.69,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "solder_mask_bridge",
+      "severity": "error",
+      "message": "Vorderseitige L\u00f6tstopp\u00f6ffnung \u00fcber Elementen mit verschiedenen Netzen",
+      "location": {
+        "x": 116.14,
+        "y": 39.69,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "solder_mask_bridge",
+      "severity": "error",
+      "message": "Vorderseitige L\u00f6tstopp\u00f6ffnung \u00fcber Elementen mit verschiedenen Netzen",
+      "location": {
+        "x": 114.74,
+        "y": 41.09,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "solder_mask_bridge",
+      "severity": "error",
+      "message": "Vorderseitige L\u00f6tstopp\u00f6ffnung \u00fcber Elementen mit verschiedenen Netzen",
+      "location": {
+        "x": 114.74,
+        "y": 41.09,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "solder_mask_bridge",
+      "severity": "error",
+      "message": "Vorderseitige L\u00f6tstopp\u00f6ffnung \u00fcber Elementen mit verschiedenen Netzen",
+      "location": {
+        "x": 116.14,
+        "y": 41.09,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "solder_mask_bridge",
+      "severity": "error",
+      "message": "Vorderseitige L\u00f6tstopp\u00f6ffnung \u00fcber Elementen mit verschiedenen Netzen",
+      "location": {
+        "x": 116.14,
+        "y": 41.09,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "solder_mask_bridge",
+      "severity": "error",
+      "message": "Vorderseitige L\u00f6tstopp\u00f6ffnung \u00fcber Elementen mit verschiedenen Netzen",
+      "location": {
+        "x": 114.74,
+        "y": 42.49,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "solder_mask_bridge",
+      "severity": "error",
+      "message": "Vorderseitige L\u00f6tstopp\u00f6ffnung \u00fcber Elementen mit verschiedenen Netzen",
+      "location": {
+        "x": 114.74,
+        "y": 42.49,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "solder_mask_bridge",
+      "severity": "error",
+      "message": "Vorderseitige L\u00f6tstopp\u00f6ffnung \u00fcber Elementen mit verschiedenen Netzen",
+      "location": {
+        "x": 116.14,
+        "y": 42.49,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "solder_mask_bridge",
+      "severity": "error",
+      "message": "Vorderseitige L\u00f6tstopp\u00f6ffnung \u00fcber Elementen mit verschiedenen Netzen",
+      "location": {
+        "x": 116.14,
+        "y": 42.49,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_edge_clearance",
+      "severity": "warning",
+      "message": "Silkscreen clipped by board edge",
+      "location": {
+        "x": 90.17,
+        "y": 31.75,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_edge_clearance",
+      "severity": "warning",
+      "message": "Silkscreen clipped by board edge",
+      "location": {
+        "x": 90.17,
+        "y": 31.75,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_edge_clearance",
+      "severity": "warning",
+      "message": "Silkscreen clipped by board edge",
+      "location": {
+        "x": 90.17,
+        "y": 31.75,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_edge_clearance",
+      "severity": "warning",
+      "message": "Silkscreen clipped by board edge",
+      "location": {
+        "x": 90.17,
+        "y": 31.75,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_edge_clearance",
+      "severity": "warning",
+      "message": "Silkscreen clipped by board edge",
+      "location": {
+        "x": 90.17,
+        "y": 31.75,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_edge_clearance",
+      "severity": "warning",
+      "message": "Silkscreen clipped by board edge",
+      "location": {
+        "x": 90.17,
+        "y": 31.75,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_issues",
+      "severity": "warning",
+      "message": "Die aktuelle Konfiguration enth\u00e4lt die Footprint-Bibliothek \"SYNCHRO_Library\" nicht",
+      "location": {
+        "x": 168.165,
+        "y": 80.03,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_issues",
+      "severity": "warning",
+      "message": "Die aktuelle Konfiguration enth\u00e4lt die Footprint-Bibliothek \"SYNCHRO_Library\" nicht",
+      "location": {
+        "x": 138.125,
+        "y": 99.695,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_issues",
+      "severity": "warning",
+      "message": "Die aktuelle Konfiguration enth\u00e4lt die Footprint-Bibliothek \"SYNCHRO_Library\" nicht",
+      "location": {
+        "x": 93.98,
+        "y": 56.21,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_issues",
+      "severity": "warning",
+      "message": "Die aktuelle Konfiguration enth\u00e4lt die Footprint-Bibliothek \"SYNCHRO_Library\" nicht",
+      "location": {
+        "x": 155.465,
+        "y": 95.27,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_issues",
+      "severity": "warning",
+      "message": "Die aktuelle Konfiguration enth\u00e4lt die Footprint-Bibliothek \"SYNCHRO_Library\" nicht",
+      "location": {
+        "x": 113.03,
+        "y": 71.41,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_issues",
+      "severity": "warning",
+      "message": "Die aktuelle Konfiguration enth\u00e4lt die Footprint-Bibliothek \"SYNCHRO_Library\" nicht",
+      "location": {
+        "x": 155.465,
+        "y": 49.59,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_issues",
+      "severity": "warning",
+      "message": "Die aktuelle Konfiguration enth\u00e4lt die Footprint-Bibliothek \"SYNCHRO_Library\" nicht",
+      "location": {
+        "x": 99.78,
+        "y": 73.66,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_issues",
+      "severity": "warning",
+      "message": "Die aktuelle Konfiguration enth\u00e4lt die Footprint-Bibliothek \"SYNCHRO_Library\" nicht",
+      "location": {
+        "x": 95.25,
+        "y": 41.91,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_issues",
+      "severity": "warning",
+      "message": "Die aktuelle Konfiguration enth\u00e4lt die Footprint-Bibliothek \"SYNCHRO_Library\" nicht",
+      "location": {
+        "x": 168.165,
+        "y": 49.59,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_issues",
+      "severity": "warning",
+      "message": "Die aktuelle Konfiguration enth\u00e4lt die Footprint-Bibliothek \"SYNCHRO_Library\" nicht",
+      "location": {
+        "x": 155.465,
+        "y": 64.79,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_issues",
+      "severity": "warning",
+      "message": "Die aktuelle Konfiguration enth\u00e4lt die Footprint-Bibliothek \"SYNCHRO_Library\" nicht",
+      "location": {
+        "x": 110.49,
+        "y": 83.82,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_issues",
+      "severity": "warning",
+      "message": "Die aktuelle Konfiguration enth\u00e4lt die Footprint-Bibliothek \"SYNCHRO_Library\" nicht",
+      "location": {
+        "x": 168.165,
+        "y": 64.77,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_issues",
+      "severity": "warning",
+      "message": "Die aktuelle Konfiguration enth\u00e4lt die Footprint-Bibliothek \"SYNCHRO_Library\" nicht",
+      "location": {
+        "x": 168.165,
+        "y": 95.31,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_issues",
+      "severity": "warning",
+      "message": "Die aktuelle Konfiguration enth\u00e4lt die Footprint-Bibliothek \"SYNCHRO_Library\" nicht",
+      "location": {
+        "x": 155.465,
+        "y": 80.07,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_issues",
+      "severity": "warning",
+      "message": "Die aktuelle Konfiguration enth\u00e4lt die Footprint-Bibliothek \"SYNCHRO_Library\" nicht",
+      "location": {
+        "x": 138.125,
+        "y": 42.545,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_issues",
+      "severity": "warning",
+      "message": "Die aktuelle Konfiguration enth\u00e4lt die Footprint-Bibliothek \"SYNCHRO_Library\" nicht",
+      "location": {
+        "x": 116.94,
+        "y": 38.63,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 107.8,
+        "y": 104.4575,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 111.76,
+        "y": 104.4575,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 96.52,
+        "y": 90.655,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 104.508752,
+        "y": 49.17,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 104.508752,
+        "y": 47.35,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 101.8925,
+        "y": 45.16,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 101.8925,
+        "y": 45.16,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 96.61,
+        "y": 35.418752,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 93.89,
+        "y": 35.418752,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 93.012812,
+        "y": 35.427973,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_overlap",
+      "severity": "warning",
+      "message": "Silkscreen clearance",
+      "location": {
+        "x": 91.192812,
+        "y": 35.427973,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "silk_over_copper",
+      "severity": "warning",
+      "message": "Silkscreen clipped by solder mask",
+      "location": {
+        "x": 94.63,
+        "y": 74.66,
+        "unit": "mm"
+      }
+    }
+  ],
+  "unconnected_count": 1,
+  "unconnected_items": [
+    {
+      "type": "unconnected_items",
+      "severity": "error",
+      "message": "Missing connection between items",
+      "items": [
+        "Pad 41_5 [GND] von U1 auf F.Cu",
+        "Pad 41_1 [GND] von U1 auf F.Cu"
+      ],
+      "location": {
+        "x": 115.44,
+        "y": 42.49,
+        "unit": "mm"
+      }
+    }
+  ]
+}

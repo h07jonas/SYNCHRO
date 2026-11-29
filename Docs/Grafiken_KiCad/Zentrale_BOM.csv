@@ -1,0 +1,21 @@
+value,footprint,quantity,references
+10k,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,6,"['R2', 'R3', 'R1', 'R5', 'R6', 'R4']"
+100nF,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,2,"['C8', 'C7']"
+B4B-XH-A_LF__SN_,SYNCHRO_Library:JST_B4B-XH-A_LF__SN_,8,"['J4', 'J6', 'J9', 'J2', 'J8', 'J3', 'J5', 'J7']"
+MountingHole_3.2mm_M3,MountingHole:MountingHole_3.2mm_M3,3,"['REF**', 'REF**', 'REF**']"
+MC74VHCT541ADWR2G,SYNCHRO_Library:SOIC127P1030X265-20N,2,"['IC1', 'IC2']"
+GSB22120RSKEU,SYNCHRO_Library:AMPHENOL_GSB22120RSKEU,1,['J1']
+470,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,1,['R12']
+LED,LED_THT:LED_D5.0mm,6,"['D5', 'D4', 'D7', 'D2', 'D6', 'D3']"
+SW_Push,Button_Switch_THT:SW_PUSH_6mm,6,"['SW3', 'SW6', 'SW1', 'SW5', 'SW2', 'SW4']"
+R-78E3.3-0.5,SYNCHRO_Library:CONV_R-78E3.3-0.5,1,['PS1']
+0.1uF,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,2,"['C4', 'C2']"
+10uF,Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder,5,"['C9', 'C10', 'C5', 'C6', 'C11']"
+694106301002,SYNCHRO_Library:694106301002,1,['J10']
+AZ1117CH-3.3TRG1,SYNCHRO_Library:SOT230P700X180-4N,1,['IC3']
+22uF,Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder,2,"['C12', 'C1']"
+220,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,5,"['R11', 'R9', 'R10', 'R7', 'R8']"
+R-78E5.0-1.0,SYNCHRO_Library:R78E5010,1,['PS2']
+PMEG3010ER,Diode_SMD:Nexperia_CFP3_SOD-123W,1,['D1']
+1uF,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,1,['C3']
+ESP32-S3-WROOM-1-N8R8,SYNCHRO_Library:ESP32S3WROOM1N8R8,1,['U1']

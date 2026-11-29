@@ -1,0 +1,31 @@
+﻿Gruppe;Referenz;Beschreibung;Hersteller-PN;Lieferant;Bestellnummer;Menge_Bedarf;Mengenregel;Bestellmenge;Preis_CHF_pro_Stk;Gesamt_CHF;Preisstatus (V=Mouser-Seite, S=Schaetzung, -=offen);Hinweis
+Zentrale;U1;ESP32-S3-WROOM-1-N8R8;ESP32-S3-WROOM-1-N8R8;Mouser;356-EP32S3WROOM1N8R8;1;+1 Reserve;2;4.560;9.12;V;Lager lt. Seite ca. 2800
+Zentrale;IC1,IC2;Octal Bus Buffer SOIC-20W;MC74VHCT541ADWR2G;Mouser;863-C74VHCT541ADWR2G;2;+1 Reserve;3;0.782;2.35;V;
+Zentrale;IC3;LDO 3.3V SOT-223;AZ1117CH-3.3TRG1;Mouser;621-AZ1117CH-3.3TRG1;1;3 Stk (billig);3;0.158;0.47;V;Ausgang laut Seite 800 mA bis 1 A
+Zentrale;PS1;DC/DC 3.3V 0.5A SIP3;R-78E3.3-0.5;Mouser;919-R-78E3.3-0.5;1;+1 Reserve;2;2.980;5.96;V;
+Zentrale;PS2;DC/DC 5V 1.0A SIP3;R-78E5.0-1.0;Mouser;919-R-78E5.0-1.0;1;+1 Reserve;2;3.700;7.40;V;Eingang 8-28 V (Seite) bzw. 6-28 V (Serie): mit 12 V unkritisch
+Zentrale;D1;Schottky 30V 1A SOD-123W;PMEG3010ER-QX;Mouser;771-PMEG3010ER-QX;1;5 Stk (billig);5;0.382;1.91;V;
+Zentrale;C1,C12;22uF 25V X7R 1210;MAAST32MSB7226MP (Taiyo Yuden);Mouser;963-MAAST32MSB7226MP;2;x2 + aufrunden;5;1.530;7.65;V;ACHTUNG: bei Mouser 0 Stk lagernd, Nachschub 16.02.2027. Alternative waehlen (z.B. Samsung CL32B226KAJNNNE, 22uF 25V X7R 1210, NICHT verifiziert)
+Zentrale;C2,C4,C7,C8;100nF 50V X7R 1206;VJ1206Y104KXXMT;Mouser;77-VJ1206Y104KXXMT;4;x5 (du wolltest mehr 100nF);20;0.520;10.40;V;Preis bei 10 Stk. Lt. Agent 25 V Nennspannung: fuer 3.3V/5V-Rails ok
+Zentrale;C3;1uF 25V X7R 1206;VJ1206Y105KLXAJ32;Mouser;77-VJ1206Y105KLXAJ32;1;5 Stk;5;2.220;11.10;V;"Preis bei 1 Stk (teuer wegen AEC-Q200); gleichwertigen 1uF 1206 X7R waehlen, falls guenstiger"
+Zentrale;C5,C6,C9,C10,C11;10uF 25V X7R 1210;TMK325AB7106KMHPR;Mouser;963-TMK325AB7106KMPR;5;x2;10;0.419;4.19;V;Hersteller-PN lt. Mouser KMHPR statt KMPR
+Zentrale;R1-R6;10k 1% 0805 (Pull-ups);RE0805FRE1010KL / RC0805FR-0710KL;Mouser;603-RE0805FRE1010KL;6;x3 (Packung);20;0.080;1.60;S;Evtl. schon vorhanden (SMD-Sortiment), Mouser-Nr. und Preis nicht verifiziert
+Zentrale;R7-R11;220R 1% 0805 (LED);RC0805FR-07220RL;Mouser;603-RC0805FR-07220RL;5;x4;20;0.080;1.60;S;Evtl. schon vorhanden, nicht verifiziert
+Zentrale;R12;470R 1% 0805;RC0805FR-07470RL;Mouser;603-RC0805FR-07470RL;1;10 Stk;10;0.080;0.80;S;Evtl. schon vorhanden, nicht verifiziert
+Zentrale;D2-D7;LED 5mm THT;WP7113GD (gruen, 568 nm);Mouser;604-WP7113GD;6;+4;10;0.280;2.80;S;LED ist GRUEN. Evtl. vorhanden (Booster-LEDs). Preis aus deiner Docs-BOM
+Zentrale;SW1-SW6;Taster 6x6 mm THT;Alps SKHH-Serie (PN unklar);Mouser;688-SKHHBY004A;6;+4;10;0.320;3.20;S;Nummer vom Agent NICHT gefunden. Fuer SW1 beim Booster hast du 'vorhanden'. Bitte pruefen oder anderen 6x6-THT-Taster waehlen
+Zentrale;J1;USB-B Buchse THT, rechtwinklig;GSB22120RSKEU;Mouser;523-GSB22120RSKEU;1;+1;2;1.450;2.90;S;Preis/Lager nicht verifiziert
+Zentrale;J2-J9;JST XH 4-pol Stiftleiste (B4B-XH-A);B4B-XH-A(LF)(SN);Mouser;306-B4BXHALFSN;8;+4;12;0.250;3.00;S;Booster-Bestellung hat davon schon 20 Stk fuer J3 (Pruefen, ob Reste reichen)
+Zentrale;J10;DC-Buchse 2.1 x 5.5 mm;694106301002 (Wuerth);Mouser;710-694106301002;1;+1;2;1.100;2.20;S;Innenstift 2.1 mm: Stecker des Netzteils muss 2.1 x 5.5 mm sein
+Zentrale;J11;Stiftleiste 1x6 RM2.54;961106-6404-AR (3M);Mouser;517-961106-6404-AR;1;+1;2;0.450;0.90;S;Mouser-Nr. nicht verifiziert
+System;-;Steckernetzteil 12V 1A fuer Zentrale;SWI12-12-E-P5;Mouser;490-SWI12-12-E-P5;1;1 Stk;1;11.200;11.20;S;Stecker-Masse und Polaritaet (Plus innen) NICHT verifiziert, vor Bestellung Datenblatt pruefen
+System;-;Schaltnetzteil 15V 350W fuer alle Booster;MeanWell LRS-350-15;(noch offen);LRS-350-15;1;1 Stk;1;;;-;Steht so im Booster-Schaltplan. In CH-Shops (Simpex, RS) nicht gefunden, Preis offen. Kleinere Alternative: LRS-150F-15 (10 A, Simpex ca. 18.60 excl. MwSt.) reicht knapp fuer 6x1.85 A
+System;-;JST XHP-4 Crimpgehaeuse 4-pol;XHP-4;Mouser (Nr. nicht geprueft);306-XHP-4;12;6 Kabel x 2 Enden, x2;25;0.110;2.75;S;Alternativ Buerklin 71F6414 / RS 820-1618 (EUR-Preise)
+System;-;JST Crimpkontakt SXH-001T-P0.6;SXH-001T-P0.6;Mouser (Nr. nicht geprueft);306-SXH-001T-P06;48;12 Gehaeuse x 4, x2 + aufrunden auf 100;100;0.030;3.00;S;Digi-Key: 16 Wochen Lieferzeit, besser Buerklin 71F6404 oder Mouser
+System;-;Kabel 4-adrig AWG 24-26 (Zentrale zu Booster);(offen);(offen);-;10;Meter: nach Anlagenlaenge festlegen;10;;;-;"Bitte Laenge pro Booster bestimmen; 6 Kabel"
+System;-;Litze 1.5 mm2 rot/schwarz (15V zu Booster);(offen);(offen);-;10;je 5 m, Laenge festlegen;10;;;-;Nach Entfernung Netzteil-Booster festlegen
+System;-;Aderendhuelsen 1.5 mm2, 100 Stk;(RS 211-4280);RS CH;211-4280;1;1 Packung;1;5.100;5.10;V;Richtpreis RS
+System;-;Netzkabel CH Typ J, offenes Ende;(offen);(offen);-;1;1 Stk;1;;;-;Netzseite nur durch Fachperson verdrahten, Netzteil beruehrungssicher montieren
+System;-;Crimpzange fuer XH-Kontakte (nur falls nicht vorhanden);z.B. Engineer PA-09 / IWISS SN-28B;(offen);-;1;nur falls nicht vorhanden;1;;;-;XH-Kontakte lassen sich ohne passende Zange kaum sauber crimpen
+
+;;;;;;;;;SUMME (nur Zeilen mit Preis);101.60;;Netzteil LRS-350-15, Kabel, Litze, Netzkabel, Zange fehlen in der Summe
