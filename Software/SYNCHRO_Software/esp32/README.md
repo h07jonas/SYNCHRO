@@ -9,6 +9,12 @@ Die Web-App spricht per **WebSocket (Port 81, JSON)** mit dem ESP32. Der ESP32 e
    Ohne WLAN-Daten öffnet der ESP32 das WLAN **SYNCHRO** (Passwort `synchro123`), IP `192.168.4.1`.
 4. PC ins gleiche WLAN, `start_localhost.bat` starten, oben in der Leiste die IP eintragen → **ESP32 verbinden**.
 
+## USB statt WLAN
+In Chrome/Edge oben **USB verbinden** klicken und den COM-Port des ESP32 wählen. Dieselben JSON-Nachrichten laufen als
+Textzeilen über das USB-Kabel (115200 Baud). Der Seriell-Monitor muss dabei geschlossen sein.
+Beim Öffnen startet der ESP32 meist neu; die Seite wiederholt `hello`, bis er antwortet.
+Gleisstrom startet in der Seite immer **aus**, gespeicherte Geschwindigkeiten werden beim Laden auf 0 gesetzt.
+
 ## Verdrahtung (H-Brücke)
 | ESP32 | H-Brücke |
 |-------|----------|

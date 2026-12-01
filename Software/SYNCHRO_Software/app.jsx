@@ -262,7 +262,7 @@ function LibraryModal({ onAdd, onClose }) {
 
   const [cName, setCName] = useState('Meine Lok');
   const [cAddr, setCAddr] = useState('3');
-  const [cModel, setCModel] = useState(LOCO_ROSTER[5]?.id || LOCO_ROSTER[0].id);
+  const [cModel, setCModel] = useState(LOCO_ROSTER.find(l => l.id === 'custom-01')?.id || LOCO_ROSTER[0].id);
   const [cColor, setCColor] = useState('#8a8a85');
 
   useEffect(() => {
@@ -438,19 +438,17 @@ function App() {
   const [roster, setRoster] = useState(() => {
     try {
       const saved = JSON.parse(localStorage.getItem('rm-roster') || '');
-      return Array.isArray(saved) && saved.length > 0 ? saved : makeDefaultRoster();
+      const list = Array.isArray(saved) && saved.length > 0 ? saved : makeDefaultRoster();
+      // echte Lok (Adresse 3) immer ganz oben, auch bei gespeicherter Liste
+      const real = list.filter(i => i.id === 'inst-custom-01').map(i => ({ ...i, name: i.name === 'Eigene Lok' ? 'Meine Lok DH10C' : i.name }));
+      return [...real, ...list.filter(i => i.id !== 'inst-custom-01')];
     } catch { return makeDefaultRoster(); }
   });
 
   // ── Active loco selection ──
-  const [activeId, setActiveId] = useState(() => {
-    try {
-      const savedId = JSON.parse(localStorage.getItem('rm-app-state') || '{}').activeId || '';
-      // Migrate old format: 'electric-01' → 'inst-electric-01'
-      if (savedId && !savedId.startsWith('inst-')) return 'inst-' + savedId;
-      return savedId || ('inst-' + LOCO_ROSTER[2].id);
-    } catch { return 'inst-' + LOCO_ROSTER[2].id; }
-  });
+  // Beim Start ist immer die echte Lok (Adresse 3) ausgewählt
+  const [activeId, setActiveId] = useState('inst-custom-01');
+
 
   // ── Statuses: speed/direction/functions per instance ──
   const [statuses, setStatuses] = useState(() => {
@@ -463,7 +461,7 @@ function App() {
       const migrated = {};
       for (const [k, v] of Object.entries(saved)) {
         const key = k.startsWith('inst-') ? k : 'inst-' + k;
-        migrated[key] = { speed: 0, direction: 1, functions: [], ...v };
+        migrated[key] = { speed: 0, direction: 1, functions: [], ...v, speed: 0 };   // Sicherheit: nach Reload nie mit altem Tempo anfahren
       }
       return { ...defaults, ...migrated };
     } catch { return defaults; }
@@ -471,9 +469,8 @@ function App() {
 
   const [emergency,    setEmergency]   = useState(false);
   const [savedSpeeds,  setSavedSpeeds] = useState({});
-  const [power,        setPower]       = useState(() => {
-    try { return JSON.parse(localStorage.getItem('rm-app-state') || '{}').power ?? true; } catch { return true; }
-  });
+  // Gleisstrom startet immer AUS (Sicherheit: nach Seiten-Reload/Verbinden nie automatisch Spannung aufs Gleis)
+  const [power,        setPower]       = useState(false);
   const [now,          setNow]         = useState(new Date());
   const [voltage]                      = useState(16.2);
   const [tempInternal, setTempInternal]= useState(34.5);
@@ -663,6 +660,8 @@ function App() {
     }
   };
 
+  const espUsb = () => window.Esp32Link.connectUsb();
+
   // Gleisstrom + Not-Aus → ESP32 (läuft auch beim (Wieder-)Verbinden, damit der ESP32 den Stand bekommt)
   useEffect(() => {
     if (espState !== 'on') return;
@@ -743,6 +742,9 @@ function App() {
                    onChange={e => setEspHost(e.target.value)}
                    onKeyDown={e => { if (e.key === 'Enter') espToggle(); }}
                    style={{ width: '170px', padding: '6px 8px', border: '1px solid var(--hair-2)', borderRadius: '6px', background: 'var(--surface)', color: 'var(--ink)', font: 'inherit', fontSize: '12px' }}/>
+            {espState === 'off' && (
+              <button className="power-btn" onClick={espUsb} title="ESP32 per USB-Kabel (Chrome/Edge)">USB verbinden</button>
+            )}
             <button className={'power-btn ' + (espState === 'on' ? 'on' : '')} onClick={espToggle}
                     style={espState === 'error' ? { color: 'var(--red)', borderColor: 'var(--red)' } : {}}>
               <span className="power-dot" style={espState === 'error' ? { background: 'var(--red)' } : {}}/>

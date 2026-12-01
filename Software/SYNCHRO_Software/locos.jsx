@@ -272,8 +272,8 @@ Loco.shunter = {
 // 06 — GENERIC CUSTOM LOCO ---------------------------------------------
 Loco.custom = {
   id: 'custom-01',
-  name: 'Eigene Lok',
-  type: 'DCC Decoder',
+  name: 'Meine Lok DH10C',
+  type: 'Echte Lok · DCC Adr. 3',
   road: 'Custom',
   addr: 3,
   maxKmh: 120,
@@ -294,7 +294,7 @@ Loco.custom = {
   )
 };
 
-const LOCO_ROSTER = [Loco.steam, Loco.diesel, Loco.electric, Loco.hsr, Loco.shunter, Loco.custom];
+const LOCO_ROSTER = [Loco.custom, Loco.steam, Loco.diesel, Loco.electric, Loco.hsr, Loco.shunter];   // die echte Lok (Adresse 3) steht ganz oben
 
 window.LOCO_ROSTER = LOCO_ROSTER;
 window.Loco = Loco;

@@ -10,12 +10,16 @@
 #include <ESPmDNS.h>
 #include <WebSocketsServer.h>
 #include <ArduinoJson.h>
+// DCC-Pins wie im funktionierenden Lok-Test: L6203 IN1 = IO13, IN2 = IO12, kein Enable-Pin
+#define DCC_PIN_A  13
+#define DCC_PIN_B  12
+#define DCC_PIN_EN -1
 #include "dcc.h"
 
 // ── WLAN ───────────────────────────────────────────────────
 // Leer lassen = ESP32 spannt ein eigenes WLAN "SYNCHRO" auf (IP 192.168.4.1)
-const char* WIFI_SSID = "";
-const char* WIFI_PASS = "";
+const char* WIFI_SSID = "WN-1CF2A0";
+const char* WIFI_PASS = "gvpu2xhk49";
 const char* AP_SSID   = "SYNCHRO";
 const char* AP_PASS   = "synchro123";     // mind. 8 Zeichen
 const int   AP_CHANNEL = 6;
@@ -46,12 +50,24 @@ Loco* findLoco(uint16_t addr, bool create) {
   return nullptr;
 }
 
+const uint8_t USB_CLIENT = 255;           // Pseudo-Client: Befehle per USB-Kabel (JSON-Zeilen)
+bool usbSeen = false;
+
+void sendTo(uint8_t client, String s) {
+  if (client == USB_CLIENT) Serial.println(s); else ws.sendTXT(client, s);
+}
+
 void broadcastStatus() {
   JsonDocument d; d["t"] = "status"; d["power"] = trackOn; d["estop"] = estopActive;
   String s; serializeJson(d, s); ws.broadcastTXT(s);
+  if (usbSeen) Serial.println(s);
 }
 
+uint32_t powerOnAt = 0;
+const uint32_t SOFTSTART_MS = 1500;       // nach Gleis-EIN erst nur Idle-Pakete (Einschalttest: sanft loest den Latch nicht aus)
+
 void setPower(bool on) {
+  if (on && !trackOn) powerOnAt = millis();
   trackOn = on;
   dcc::trackPower(on);
 }
@@ -67,7 +83,7 @@ void handle(uint8_t client, const JsonDocument& d) {
   const char* t = d["t"] | "";
   if (!strcmp(t, "hello")) {
     JsonDocument r; r["t"] = "hello"; r["fw"] = FW_VERSION; r["power"] = trackOn;
-    String s; serializeJson(r, s); ws.sendTXT(client, s);
+    String s; serializeJson(r, s); sendTo(client, s);
   } else if (!strcmp(t, "ping")) {
     // lastRx wurde schon aktualisiert
   } else if (!strcmp(t, "power")) {
@@ -143,6 +159,21 @@ void setup() {
 void loop() {
   ws.loop();
 
+  // USB: JSON-Zeilen von der Web-App (Web Serial)
+  static String line;
+  while (Serial.available()) {
+    char c = Serial.read();
+    if (c == '\n') {
+      line.trim();
+      if (line.length() && line[0] == '{') {
+        lastRx = millis(); usbSeen = true;
+        JsonDocument d;
+        if (!deserializeJson(d, line)) handle(USB_CLIENT, d);
+      }
+      line = "";
+    } else if (line.length() < 400) line += c;
+  }
+
   // Lebenszeichen auf der seriellen Konsole (hilft bei der Fehlersuche)
   static uint32_t lastLog = 0;
   if (millis() - lastLog > 5000) {
@@ -153,13 +184,14 @@ void loop() {
 
   // Watchdog: Browser meldet sich nicht mehr → Loks anhalten (einmalig)
   static bool wdFired = false;
-  if (ws.connectedClients() > 0) {
+  if (ws.connectedClients() > 0 || usbSeen) {
     if (millis() - lastRx > WATCHDOG_MS) { if (!wdFired) { stopAll(false); wdFired = true; } }
     else wdFired = false;
   }
 
   // Nächstes DCC-Paket nachliefern, sobald die ISR bereit ist
   if (dcc::wantsPacket()) {
+    if (trackOn && millis() - powerOnAt < SOFTSTART_MS) { dcc::submit(dcc::idle()); return; }
     static int rr = 0, step = 0;
     if (qHead != qTail) { dcc::submit(q[qHead]); qHead = (qHead + 1) % QMAX; return; }
     for (int tries = 0; tries < MAX_LOCOS; tries++) {

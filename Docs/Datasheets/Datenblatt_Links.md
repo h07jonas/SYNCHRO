@@ -1,21 +1,22 @@
-# SYNCHRO: Datenblatt-Links
+# SYNCHRO: Datenblätter (Stand 01.12.2026)
 
-Schon im Ordner: DS_L6203_ST.pdf, DS_6N137_Vishay.pdf, DS_SMAJ_TVS_Vishay.pdf
+Alle PDFs liegen in diesem Ordner. Die Links sind die Quellen, von denen sie geladen wurden.
 
-Link öffnen, im PDF-Viewer auf Herunterladen klicken, dann die Datei wie unten benennen.
-Einige Links stammen aus dem Gedächtnis. Falls einer ins Leere läuft: Teilenummer + "datasheet" suchen.
-
-| Bauteil | Hersteller | Speichern als | Link |
-|---|---|---|---|
-| 1N4148 | Vishay | DS_1N4148_Vishay.pdf | https://www.vishay.com/docs/81857/1n4148.pdf |
-| LM393 | Texas Instruments | DS_LM393_TI.pdf | https://www.ti.com/lit/ds/symlink/lm393.pdf |
-| SN74HC02 | Texas Instruments | DS_SN74HC02_TI.pdf | https://www.ti.com/lit/ds/symlink/sn74hc02.pdf |
-| MC74VHCT541A | onsemi | DS_MC74VHCT541A_onsemi.pdf | https://www.onsemi.com/pdf/datasheet/mc74vhct541a-d.pdf |
-| ESP32-S3-WROOM-1 | Espressif | DS_ESP32-S3-WROOM-1_Espressif.pdf | https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf |
-| ESP32-S3 (Chip) | Espressif | DS_ESP32-S3_Espressif.pdf | https://www.espressif.com/sites/default/files/documentation/esp32-s3_datasheet_en.pdf |
-| R-78E 0.5 | Recom | DS_R-78Exx-0.5_Recom.pdf | https://www.recom-power.com/pdf/Innoline/R-78Exx-0.5.pdf |
-| R-78E 1.0 | Recom | DS_R-78Exx-1.0_Recom.pdf | https://www.recom-power.com/pdf/Innoline/R-78Exx-1.0.pdf |
-| AZ1117C | Diodes Inc. | DS_AZ1117C_Diodes.pdf | https://www.diodes.com/assets/Datasheets/AZ1117C.pdf |
-| PMEG3010ER | Nexperia | DS_PMEG3010ER_Nexperia.pdf | https://assets.nexperia.com/documents/data-sheet/PMEG3010ER.pdf |
-| LRS-350-15 | Mean Well | DS_LRS-350_MeanWell.pdf | https://www.meanwell.com/Upload/PDF/LRS-350/LRS-350-SPEC.PDF |
-| MF-R185 | Bourns | DS_MF-R185_Bourns.pdf | https://www.bourns.com/docs/Product-Datasheets/MF-R.pdf |
+| Datei | Bauteil | Quelle |
+|---|---|---|
+| DS_L6203_ST.pdf | L6203 H-Brücke | ST |
+| DS_6N137_Vishay.pdf | 6N137 Optokoppler | Vishay |
+| DS_SMAJ_TVS_Vishay.pdf | SMAJ TVS-Diode | Vishay |
+| DS_LM393_TI.pdf | LM393 Komparator | https://www.ti.com/lit/ds/symlink/lm393.pdf |
+| DS_SN74HC02_TI.pdf | 74HC02 NOR-Gatter | https://www.ti.com/lit/ds/symlink/sn74hc02.pdf |
+| DS_MC74VHCT541A_onsemi.pdf | MC74VHCT541A Puffer | https://www.onsemi.com/pdf/datasheet/mc74vhc541-d.pdf |
+| DS_1N4148_Vishay.pdf | 1N4148 Diode | Vishay |
+| DS_1N4148_Nexperia.pdf | 1N4148 Diode (BOM-Link) | https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf |
+| DS_PMEG3010ER_Nexperia.pdf | PMEG3010ER Schottky | https://assets.nexperia.com/documents/data-sheet/PMEG3010ER.pdf |
+| DS_AZ1117C_Diodes.pdf | AZ1117C 3,3-V-Regler | https://www.diodes.com/assets/Datasheets/AZ1117C.pdf |
+| DS_R-78Exx-0.5_Recom.pdf | R-78Exx-0.5 Schaltregler | https://www.recom-power.com/pdf/Innoline/R-78Exx-0.5.pdf |
+| DS_R-78Exx-1.0_Recom.pdf | R-78Exx-1.0 Schaltregler | https://www.recom-power.com/pdf/Innoline/R-78Exx-1.0.pdf |
+| DS_LRS-150_MeanWell.pdf | LRS-150-15 Netzteil | https://www.meanwell.com/Upload/PDF/LRS-150/LRS-150-SPEC.PDF |
+| DS_MF-R185_Bourns.pdf | MF-R Polyfuse | https://www.bourns.com/docs/Product-Datasheets/MF-R.pdf |
+| DS_ESP32-S3-WROOM-1_Espressif.pdf | ESP32-S3-WROOM-1 Modul | Espressif (documentation.espressif.com) |
+| DS_ESP32-S3_Espressif.pdf | ESP32-S3 Chip | Espressif (documentation.espressif.com) |

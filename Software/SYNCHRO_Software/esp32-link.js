@@ -23,7 +23,59 @@
     subs.forEach((fn) => { try { fn({ state, info }); } catch (e) { console.error(e); } });
   }
 
+  // ── USB (Web Serial, nur Chrome/Edge) ──
+  let usb = null;   // { port, writer, reader, helloTimer }
+  const enc = new TextEncoder();
+
+  function handleMsg(m) {
+    if (m.t === 'hello') emit('on', m);   // erst nach Antwort des ESP32 gilt die Verbindung als aktiv
+    else if (m.t === 'status') emit(state, Object.assign({}, info, m));
+  }
+
+  function usbCleanup(u) {
+    if (!u) return;
+    clearInterval(u.helloTimer); clearInterval(hbTimer); hbTimer = null;
+    try { u.reader.cancel(); } catch {}
+    try { u.writer.releaseLock(); } catch {}
+    setTimeout(() => { try { u.port.close(); } catch {} }, 100);
+  }
+
+  async function connectUsb() {
+    if (!('serial' in navigator)) { emit('error'); alert('USB-Verbindung braucht Chrome oder Edge (Web Serial).'); return; }
+    wantOpen = false; clearTimers();
+    if (ws) { const old = ws; ws = null; old.onclose = null; old.close(); }
+    let port;
+    try { port = await navigator.serial.requestPort(); } catch { emit('off', null); return; }   // Auswahl abgebrochen
+    emit('connecting');
+    try { await port.open({ baudRate: 115200 }); } catch (e) { console.error(e); emit('error'); return; }
+    const writer = port.writable.getWriter();
+    const reader = port.readable.getReader();
+    const u = usb = { port, writer, reader, helloTimer: null };
+    // Beim Öffnen startet der ESP32 meist neu → hello wiederholen, bis er antwortet
+    u.helloTimer = setInterval(() => { if (state !== 'on') rawSend({ t: 'hello', client: 'railmaster' }); }, 500);
+    hbTimer = setInterval(() => { if (state === 'on') rawSend({ t: 'ping' }); }, HEARTBEAT_MS);
+    (async () => {
+      const dec = new TextDecoder(); let buf = '';
+      try {
+        for (;;) {
+          const { value, done } = await reader.read();
+          if (done) break;
+          buf += dec.decode(value, { stream: true });
+          let i;
+          while ((i = buf.indexOf('\n')) >= 0) {
+            const line = buf.slice(0, i).trim(); buf = buf.slice(i + 1);
+            if (line[0] !== '{') continue;   // Log-Zeilen des ESP32 ignorieren
+            let m; try { m = JSON.parse(line); } catch { continue; }
+            handleMsg(m);
+          }
+        }
+      } catch (e) { console.error(e); }
+      if (usb === u) { usb = null; usbCleanup(u); emit('error'); }
+    })();
+  }
+
   function rawSend(obj) {
+    if (usb) { usb.writer.write(enc.encode(JSON.stringify(obj) + '\n')).catch(() => {}); return true; }
     if (ws && ws.readyState === WebSocket.OPEN) { ws.send(JSON.stringify(obj)); return true; }
     return false;
   }
@@ -53,8 +105,7 @@
     };
     sock.onmessage = (ev) => {
       let m; try { m = JSON.parse(ev.data); } catch { return; }
-      if (m.t === 'hello') emit('on', m);   // erst nach Antwort des ESP32 gilt die Verbindung als aktiv
-      else if (m.t === 'status') emit(state, Object.assign({}, info, m));
+      handleMsg(m);
     };
     sock.onerror = () => { /* onclose folgt */ };
     sock.onclose = () => {
@@ -66,7 +117,9 @@
   }
 
   window.Esp32Link = {
+    connectUsb,
     connect(h) {
+      if (usb) { const u = usb; usb = null; usbCleanup(u); }
       host = String(h || '').trim().replace(/^wss?:\/\//, '').replace(/[:/].*$/, '');
       if (!host) return;
       wantOpen = true;
@@ -75,6 +128,7 @@
     },
     disconnect() {
       wantOpen = false; clearTimers();
+      if (usb) { const u = usb; usb = null; usbCleanup(u); }
       if (ws) { const old = ws; ws = null; old.onclose = null; old.close(); }
       emit('off', null);
     },
