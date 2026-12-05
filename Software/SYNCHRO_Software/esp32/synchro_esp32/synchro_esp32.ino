@@ -10,10 +10,14 @@
 #include <ESPmDNS.h>
 #include <WebSocketsServer.h>
 #include <ArduinoJson.h>
-// DCC-Pins wie im funktionierenden Lok-Test: L6203 IN1 = IO13, IN2 = IO12, kein Enable-Pin
-#define DCC_PIN_A  13
-#define DCC_PIN_B  12
-#define DCC_PIN_EN -1
+// DCC-Pins:
+//   klassischer ESP32 (Lok-Test mit L6203): IN1 = IO13, IN2 = IO12, kein Enable-Pin
+//   ESP32-S3 (SYNCHRO-Zentrale): IO4 / IO5 (Standard aus dcc.h)
+#if CONFIG_IDF_TARGET_ESP32
+  #define DCC_PIN_A  13
+  #define DCC_PIN_B  12
+  #define DCC_PIN_EN -1
+#endif
 #include "dcc.h"
 
 // ── WLAN ───────────────────────────────────────────────────
