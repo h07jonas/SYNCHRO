@@ -1,82 +1,71 @@
-SYNCHRO
-System for Yielding Networked CHannel Rail Operation
-SYNCHRO is a modular, high-performance digital model railroad control ecosystem architecture based on the DCC (Digital Command Control) standard. Designed for robust deployment and high signal integrity, the system strictly separates timing and network logic from high-power distribution. Key design pillars include deterministic signal generation, total galvanic isolation to prevent ground loops, and autonomous hardware-level fault management.
+# SYNCHRO
 
-System Architecture
-The ecosystem is decoupled into three primary hardware modules, allowing independent scaling of logic processing, track driving power, and distributed accessory control.
+**System for Yielding Networked CHannel Rail Operation**
 
-              +-----------------------------------+
-              |      SYNCHRO_Zentrale (MCU)       |
-              |  - Timing, Protocol & Networking  |
-              +-----------------------------------+
-                                |
-                                v (Logic Signal / Differential)
-              +-----------------------------------+
-              |      SYNCHRO_Booster (Power)      |
-              |  - Galvanic Isolation (6N137)     |
-              |  - Power H-Bridge & Short Control |
-              +-----------------------------------+
-                                |
-                                v (14V DCC Track Power)
-              +-----------------------------------+
-              |        SYNCHRO_Modul (Acc.)       |
-              |  - Signal Monitoring & Decoding   |
-              |  - Inductive Load Drivers         |
-              +-----------------------------------+
-1. Control Unit (SYNCHRO_Zentrale)
-The core processing hub handles the network stack, user interface routing, and precision generation of the digital DCC packet stream. It operates entirely on low-voltage logic levels with no direct track-driving capabilities to protect processing assets.
+SYNCHRO is a web-controlled DCC command station and booster for model railways, built as a school project at AGS Basel (BÜP, autumn semester 2026) by Jonas Henz. A browser on a phone or laptop talks over WiFi to an ESP32, which generates the DCC signal. A booster board with optical isolation and electronic short-circuit protection drives the track.
 
-Core Processor: ESP32-S3 microcontroller utilizing its hardware Remote Control (RMT) peripheral engine. This configuration guarantees jitter-free, deterministic DCC bit-timing through dedicated hardware channels, leaving the dual-core CPU free to handle concurrent Wi-Fi, network protocols, and application layer connectivity.
+The full write-up is in [`Docs/SYNCHRO_Final_Project_Documentation.docx`](Docs/SYNCHRO_Final_Project_Documentation.docx). A short demo video is in `Docs/Video/`.
 
-Signal Integrity: Integrated high-speed bus drivers and differential level shifters (MAX485 / 74AHCT125) ensure noise-immune, differential transmission of the logic stream across longer cables to downstream power boosters.
+## Status
 
-Connectivity: Native USB-C interface providing USB-to-UART bridging for active monitoring, high-rate firmware flashing, and interfacing with industry-standard PC-based railroad command software.
+| Part | Status |
+|------|--------|
+| Web app and ESP32 firmware | Implemented and running |
+| SYNCHRO_Booster v3.0 | One board assembled and tested: drives a locomotive, short-circuit latch and galvanic isolation work (5 boards ordered) |
+| SYNCHRO_Zentrale | Assembled and working; two wires fix the VCC and EN connection of the ESP32 module (revision 2 will correct the schematic) |
+| SYNCHRO_Modul | Not built, outlook only |
 
-2. Power Booster (SYNCHRO_Booster)
-The power-amplification stage isolates the sensitive low-voltage logic signals coming from the Control Unit, scales the voltage rail, and manages high-current output zones to safely drive individual track blocks.
+Known limits: the booster latch also trips when the track is switched on with a decoder connected (harmless, SW1 resets it); no RailCom feedback; turnouts and signals in the web app only change the picture.
 
-Galvanic Isolation: High-speed 6N137 optocouplers completely break the ground loops between the upstream logic reference ground and the high-current track power ground, preventing destructive feedback currents.
+## How it works
 
-Power Stage: Integrated Full H-Bridge driver (L6203 or discrete N-channel MOSFET bridge layout) optimized to switch high currents at standard track voltages (14V targeted specifically for N-scale layout compliance).
+```
+Browser (web app)
+   │  WebSocket, JSON, port 81
+   ▼
+SYNCHRO_Zentrale  ESP32-S3, DCC from a 1 MHz timer interrupt (IO4 = A, IO5 = B)
+   │  2 × MC74VHCT541 buffer, up to 8 outputs, JST XH4 (+5V_Z, A, B, GND_Z)
+   ▼
+SYNCHRO_Booster   6N137 optocouplers → L6203 H-bridge → track (about 15 V)
+                  shunt + LM393 + 74HC02 latch: overcurrent trip at 2.0 A, reset with SW1
+   ▼
+Locomotive decoder (tested with Döhler & Haass DH10C-3, address 3)
+```
 
-Autonomous Overcurrent Protection: A high-speed hardware-level short-circuit protection loop combining a precision low-side shunt resistor and an analog LM393 comparator. This safety mechanism achieves sub-millisecond latching shutdown independently of MCU firmware involvement, preventing thermal runaway during track shorts.
+The control side and the power side share no ground. Only the optocouplers cross the isolation slot on the booster.
 
-3. Peripheral Module (SYNCHRO_Modul)
-An accessory and function decoder designed to directly tap and monitor the active 14V DCC data stream from the rails, extracting configuration commands to actuate turnouts, mechanical servos, or signal arrays.
+## Folder structure
 
-Logic Processing: Cost-optimized microcontrollers (ESP32-C3 or ATtiny architectures) coupled with an isolated input filtering stage optimized for reliable track-packet decoding under harsh electronic environments.
+| Folder | Content |
+|--------|---------|
+| `Docs/` | Final project documentation, requirements, cost calculation, order list, datasheets (`Docs/Datasheets/`), KiCad exports (`Docs/Grafiken_KiCad/`), demo video |
+| `Hardware/SYNCHRO_Zentrale/` | KiCad project of the central unit, Gerber files |
+| `Hardware/SYNCHRO_Booster/v3.0/` | KiCad project of the current booster, Gerber files, STEP model |
+| `Hardware/Gehaeuse/` | 3D-printed enclosure (STEP, STL, generator script) |
+| `Hardware/LTSpice/` | Simulation of the trip threshold and filter (`Booster_Sim_V1.3`) |
+| `Hardware/Library/` | Symbols, footprints and 3D models used in the KiCad projects |
+| `Software/SYNCHRO_Software/` | Web app and ESP32 firmware (`esp32/synchro_esp32/`), message protocol in `esp32/PROTOKOLL.md` |
+| `Software/SYNCHRO_DCC_Testsoftware_v1.0/` | PlatformIO test program for the locomotive ramp test |
+| `archiv/` | Superseded versions, backups and working files, with the original folder structure |
 
-Output Driver: High-density, multi-channel Darlington/DMOS transistor arrays (TBD62083AFG / ULN2803A) equipped with integrated clamp diodes to safely absorb inductive flyback voltages generated by heavy turnout switch coils.
+## Getting started
 
-Interface Matrix: Universal pin headers and robust terminal blocks customizable via firmware configurations to run solenoid matrix turnouts, static LED signaling displays, or PWM-driven RC servos.
+1. Open `Software/SYNCHRO_Software/esp32/synchro_esp32/synchro_esp32.ino` in the Arduino IDE (board package `esp32` core 3.x, libraries WebSockets and ArduinoJson 7) and upload it. The ESP32 opens the WiFi `SYNCHRO` at `192.168.4.1`. Details are in `Software/SYNCHRO_Software/esp32/README.md`.
+2. Join that WiFi, start `Software/SYNCHRO_Software/start_localhost.bat` and enter the IP address in the top bar of the web app.
+3. Connect the Zentrale to a booster with the XH4 cable, power the booster with 15 V and press "Gleis ein".
 
-Repository Structure
-The directory tree is split logically into engineering domains to facilitate clean version control and modular updates via the graphical Antigravity 2 interface.
+## Hardware notes
 
-SYNCHRO/
-├── .gitignore                      # Top-level filter for KiCad/IDE artifacts
-├── README.md                       # Core system documentation
-├── git_universal_manager.ps1       # Antigravity 2 - Engine
-├── Start_Universal_Git_Manager.bat # Antigravity 2 - Launcher
-├── Datasheets/                     # Electronic component documentation
-├── Docs/                           # System specifications and schematics
-├── Software/                       # Source code (Firmware, Apps)
-└── Hardware/                       # Electronic Design Automation (EDA)
-├── SYNCHRO_Booster/            # KiCad files for Power Booster
-├── SYNCHRO_Zentrale/           # KiCad files for Control Unit
-└── SYNCHRO_Modul/              # KiCad files for Accessory Decoder
+- All boards are designed in KiCad. `*.kicad_pro`, `*.kicad_sch` and `*.kicad_pcb` are versioned. Backups (`-backups/`, `*.bak`), local state (`*.kicad_prl`) and `.history/` are ignored through `.gitignore`.
+- The Zentrale needs 12 V at J10. The booster needs an external supply (Mean Well LRS-150-15, 15 V, 10 A is used).
+- The ESP32 must never be connected directly to the track.
 
-Hardware Development & CAD Rules
-All schematics and PCB designs are standardized on KiCad. To prevent repository bloating and synchronization conflicts, adhere strictly to the following tracking protocols:
+## Tools
 
-Versioned Files
-*.kicad_pro — Project tracking configurations.
+`git_universal_manager.ps1` and `Start_Universal_Git_Manager.bat` are a small helper for Git operations on this repository.
 
-*.kicad_sch — Schematic design worksheets (modular sheet hierarchies are preferred).
+## License
 
-*.kicad_pcb — Board layout designs (S-Expression plain text files optimized for line-by-line git diff operations).
+See [`LICENSE`](LICENSE) for the license of the software and [`LICENSE-HARDWARE-DOCS`](LICENSE-HARDWARE-DOCS) for the hardware design files and the documentation.
 
-Ignored Assets
-Local working state files (.kicad_prl), automated schematic backups (-backups/, *.bak), and local editor history configurations (.history/) are systematically excluded via the global .gitignore.
-
-Production assets (Gerber photo-plots, NC drill coordinates, IPC-D-356 netlists, and structural 3D .step files) must be exported exclusively to isolated release packages or tracked explicitly via Git LFS if required.
+© 2026 Jonas Henz

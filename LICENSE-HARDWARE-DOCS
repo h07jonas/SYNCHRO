@@ -1,0 +1,25 @@
+SYNCHRO - License for hardware design files and documentation
+
+Copyright (c) 2026 Jonas Henz
+
+Unless noted otherwise, the following parts of this repository are licensed
+under the Creative Commons Attribution 4.0 International License (CC BY 4.0):
+
+  - Hardware/   KiCad projects (schematics, PCB layouts), Gerber files,
+                enclosure models (STEP, STL) and the generator script,
+                LTspice simulations
+  - Docs/       project documentation, graphics, cost calculation, demo video
+
+You are free to share and adapt this material for any purpose, even
+commercially, as long as you give appropriate credit ("SYNCHRO by Jonas Henz"),
+provide a link to the license and indicate if changes were made.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary:           https://creativecommons.org/licenses/by/4.0/
+
+The material is provided "as is", without warranty of any kind. The boards
+carry track voltage and current. Build and use them at your own risk.
+
+Exceptions: datasheets (Docs/Datasheets/), manufacturer library parts
+(Hardware/Library/) and other third-party files remain under the terms of
+their respective owners and are not covered by this license.
